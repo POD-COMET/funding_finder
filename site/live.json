@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-02T20:23:37.640Z",
+ "generated": "2026-12-03T02:51:50.982Z",
  "sources": {
   "ESA": {
    "ok": true,
-   "checked": "2026-12-02T20:23:37.640Z",
-   "updated": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
+   "updated": "2026-12-03T02:51:50.982Z",
    "count": 171,
    "items": [
     {
@@ -1915,9 +1915,9 @@
   },
   "EU": {
    "ok": true,
-   "checked": "2026-12-02T20:23:37.640Z",
-   "updated": "2026-12-02T20:23:37.640Z",
-   "count": 1090,
+   "checked": "2026-12-03T02:51:50.982Z",
+   "updated": "2026-12-03T02:51:50.982Z",
+   "count": 1088,
    "items": [
     {
      "source": "EU",
@@ -4129,18 +4129,6 @@
     },
     {
      "source": "EU",
-     "id": "eu-DIGITAL-ECCC-2024-DEPLOY-NCC-06-MS-COORDINATION",
-     "ref": "DIGITAL-ECCC-2024-DEPLOY-NCC-06-MS-COORDINATION",
-     "title": "Deploying The Network of National Coordination Centres with Member States",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-ECCC-2024-DEPLOY-NCC-06-MS-COORDINATION",
-     "opens": "2026-01-12",
-     "deadline": "2026-12-02",
-     "kind": "EU call for proposals",
-     "status": "open",
-     "programme": "43152860"
-    },
-    {
-     "source": "EU",
      "id": "eu-3fe6939d-a2bc-4a2a-ab20-c4c463b1a800-PIN",
      "ref": "3fe6939d-a2bc-4a2a-ab20-c4c463b1a800-PIN",
      "title": "JRC Ispra Servizi Doganali",
@@ -4345,18 +4333,6 @@
     },
     {
      "source": "EU",
-     "id": "eu-HORIZON-CL6-2025-01-CIRCBIO-15",
-     "ref": "HORIZON-CL6-2025-01-CIRCBIO-15",
-     "title": "European partnership: Forests and Forestry for a Sustainable Future",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2025-01-CIRCBIO-15",
-     "opens": "2026-09-15",
-     "deadline": "2026-12-02",
-     "kind": "EU call for proposals",
-     "status": "open",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
      "id": "eu-362d98a9-2773-425e-987f-c1c0dd79a9b6-CN",
      "ref": "362d98a9-2773-425e-987f-c1c0dd79a9b6-CN",
      "title": "List of vendors for the provision of independent and on-hand expertise on specialised services in the field of intellectual property rights",
@@ -4402,18 +4378,6 @@
      "kind": "EU tender",
      "status": "open",
      "programme": "2014 - 2020"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL6-2023-GOVERNANCE-01-13",
-     "ref": "HORIZON-CL6-2023-GOVERNANCE-01-13",
-     "title": "Open source solutions for edge, cloud and mixed model applications to strengthen production and administrative capacities in agriculture",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2023-GOVERNANCE-01-13",
-     "opens": "2026-09-29",
-     "deadline": "2026-12-02",
-     "kind": "EU call for proposals",
-     "status": "open",
-     "programme": "43108390"
     },
     {
      "source": "EU",
@@ -5701,18 +5665,6 @@
     },
     {
      "source": "EU",
-     "id": "eu-e29aa6a7-6d1a-4f1f-b7e2-77559f4e9081",
-     "ref": "e29aa6a7-6d1a-4f1f-b7e2-77559f4e9081",
-     "title": "Quality Control Inspectors for ITER and Broader Approach and Roadmap Projects",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/e29aa6a7-6d1a-4f1f-b7e2-77559f4e9081",
-     "opens": "2026-10-14",
-     "deadline": "2026-12-02",
-     "kind": "EU tender",
-     "status": "open",
-     "programme": "2014 - 2020"
-    },
-    {
-     "source": "EU",
      "id": "eu-I3-2024-INV2a",
      "ref": "I3-2024-INV2a",
      "title": "Interregional Innovation Investments Strand 2a",
@@ -5818,18 +5770,6 @@
      "kind": "EU tender",
      "status": "open",
      "programme": "2014 - 2020"
-    },
-    {
-     "source": "EU",
-     "id": "eu-EuropeAid/187639/DD/ACT/US",
-     "ref": "EuropeAid/187639/DD/ACT/US",
-     "title": "Transatlantic Perspectives: Strengthening the Partnership with Think Tanks in the US",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EuropeAid/187639/DD/ACT/US",
-     "opens": "2026-09-11",
-     "deadline": "2026-12-02",
-     "kind": "EU call for proposals",
-     "status": "open",
-     "programme": "111111"
     },
     {
      "source": "EU",
@@ -9013,6 +8953,114 @@
     },
     {
      "source": "EU",
+     "id": "eu-edfbb745-a5e4-463a-aca8-59e91b9a8e31-CN",
+     "ref": "edfbb745-a5e4-463a-aca8-59e91b9a8e31-CN",
+     "title": "Development, Implementation, Maintenance and Operation of financial IT Systems",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/edfbb745-a5e4-463a-aca8-59e91b9a8e31-CN",
+     "opens": "2026-09-24",
+     "deadline": "2026-12-11",
+     "kind": "EU tender",
+     "status": "open",
+     "programme": "2014 - 2020"
+    },
+    {
+     "source": "EU",
+     "id": "eu-ac967896-e1d7-4cab-b323-a05afbb9f4d3-CN",
+     "ref": "ac967896-e1d7-4cab-b323-a05afbb9f4d3-CN",
+     "title": "Multi-Component Security Monitoring System",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/ac967896-e1d7-4cab-b323-a05afbb9f4d3-CN",
+     "opens": "2026-10-15",
+     "deadline": "2026-12-22",
+     "kind": "EU tender",
+     "status": "open",
+     "programme": "2014 - 2020"
+    },
+    {
+     "source": "EU",
+     "id": "eu-2a09f946-1a8a-469a-af03-b39486eaa29e-CN",
+     "ref": "2a09f946-1a8a-469a-af03-b39486eaa29e-CN",
+     "title": "EU-Canada Digital Partnership",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/2a09f946-1a8a-469a-af03-b39486eaa29e-CN",
+     "opens": "2026-11-16",
+     "deadline": "2027-01-20",
+     "kind": "EU tender",
+     "status": "open",
+     "programme": "2014 - 2020"
+    },
+    {
+     "source": "EU",
+     "id": "eu-bb3c4eb1-173b-4e61-986b-5b49fbf1ec12-CN",
+     "ref": "bb3c4eb1-173b-4e61-986b-5b49fbf1ec12-CN",
+     "title": "Service FWC for the Provision of Satellite Communication, related Services and Supplies (26.ISE.JP.001)",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/bb3c4eb1-173b-4e61-986b-5b49fbf1ec12-CN",
+     "opens": "2026-10-22",
+     "deadline": "2027-01-22",
+     "kind": "EU tender",
+     "status": "open",
+     "programme": "2014 - 2020"
+    },
+    {
+     "source": "EU",
+     "id": "eu-81a86407-8937-495a-9684-5d92aad7a65d-CN",
+     "ref": "81a86407-8937-495a-9684-5d92aad7a65d-CN",
+     "title": "TESTING ADVANCED DATA-COLLECTION METHODS FOR LARGE-SCALE IMPACT ASSESSMENT OF EU-SUPPORTED MICROFINANCE AND SOCIAL ENTERPRISES",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/81a86407-8937-495a-9684-5d92aad7a65d-CN",
+     "opens": "2026-12-02",
+     "deadline": "2027-01-18",
+     "kind": "EU tender",
+     "status": "open",
+     "programme": "2014 - 2020"
+    },
+    {
+     "source": "EU",
+     "id": "eu-05c4eabb-8a91-438b-b0e2-7a907fc9c441-CN",
+     "ref": "05c4eabb-8a91-438b-b0e2-7a907fc9c441-CN",
+     "title": "06D30/2026/M034 – Bruxelles - Contrat-cadre de fourniture et installation d’équipements de signalétique",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/05c4eabb-8a91-438b-b0e2-7a907fc9c441-CN",
+     "opens": "2026-10-20",
+     "deadline": "2027-02-15",
+     "kind": "EU tender",
+     "status": "open",
+     "programme": "2014 - 2020"
+    },
+    {
+     "source": "EU",
+     "id": "eu-ERASMUS-EDU-2027-PCOOP-ENGO",
+     "ref": "ERASMUS-EDU-2027-PCOOP-ENGO",
+     "title": "Partnerships for Cooperation - Cooperation Partnerships in the field of education and training submitted by European NGOs",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-PCOOP-ENGO",
+     "opens": "2026-12-02",
+     "deadline": "2027-03-09",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43353764"
+    },
+    {
+     "source": "EU",
+     "id": "eu-362f2202-bbea-4713-b039-3946562a426d-CN",
+     "ref": "362f2202-bbea-4713-b039-3946562a426d-CN",
+     "title": "Multiple framework contract for the supply of ICT hardware, spare parts, accessories and associated services (SUPEPAAS)",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/362f2202-bbea-4713-b039-3946562a426d-CN",
+     "opens": "2026-10-20",
+     "deadline": "2026-12-07",
+     "kind": "EU tender",
+     "status": "open",
+     "programme": "2014 - 2020"
+    },
+    {
+     "source": "EU",
+     "id": "eu-ERASMUS-YOUTH-2027-PCOOP-ENGO",
+     "ref": "ERASMUS-YOUTH-2027-PCOOP-ENGO",
+     "title": "Partnerships for Cooperation - Cooperation Partnerships in the field of Youth submitted by European NGOs 2027",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-PCOOP-ENGO",
+     "opens": "2026-12-02",
+     "deadline": "2027-03-09",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43353764"
+    },
+    {
+     "source": "EU",
      "id": "eu-EuropeAid/187670/DD/ACT/Multi",
      "ref": "EuropeAid/187670/DD/ACT/Multi",
      "title": "Cross-border Programme North Macedonia - Albania under the Instrument of Pre-accession Assistance (IPA III) allocations for 2024",
@@ -9217,6 +9265,42 @@
     },
     {
      "source": "EU",
+     "id": "eu-HORIZON-EIC-2027-DEFENCE-01",
+     "ref": "HORIZON-EIC-2027-DEFENCE-01",
+     "title": "EIC STEP Defence",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2027-DEFENCE-01",
+     "opens": "2026-12-01",
+     "deadline": "2027-06-01",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43108390"
+    },
+    {
+     "source": "EU",
+     "id": "eu-68bc4298-6356-4ac4-b90a-ebf22e138b47-CN",
+     "ref": "68bc4298-6356-4ac4-b90a-ebf22e138b47-CN",
+     "title": "Facility supporting Interreg NEXT programmes(2021-2027)and preparatory activities for the next MFF programming period on the EU’s ext. eastern and southern borders, in the framework of the ERDF,NDICI and CF for the use of TA. 2026CE160AT059",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/68bc4298-6356-4ac4-b90a-ebf22e138b47-CN",
+     "opens": "2026-10-13",
+     "deadline": "2026-12-04",
+     "kind": "EU tender",
+     "status": "open",
+     "programme": "2014 - 2020"
+    },
+    {
+     "source": "EU",
+     "id": "eu-8bad9bc2-6a84-4de4-a415-a4840c168680-CN",
+     "ref": "8bad9bc2-6a84-4de4-a415-a4840c168680-CN",
+     "title": "Provision of canteen, catering, cleaning and other related services",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8bad9bc2-6a84-4de4-a415-a4840c168680-CN",
+     "opens": "2026-11-11",
+     "deadline": "2026-12-15",
+     "kind": "EU tender",
+     "status": "open",
+     "programme": "2014 - 2020"
+    },
+    {
+     "source": "EU",
      "id": "eu-ERASMUS-YOUTH-2027-CB-SSA",
      "ref": "ERASMUS-YOUTH-2027-CB-SSA",
      "title": "Capacity Building in the field of Youth in Sub-Saharan Africa",
@@ -9325,123 +9409,15 @@
     },
     {
      "source": "EU",
-     "id": "eu-HORIZON-EIC-2027-DEFENCE-01",
-     "ref": "HORIZON-EIC-2027-DEFENCE-01",
-     "title": "EIC STEP Defence",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2027-DEFENCE-01",
-     "opens": "2026-12-01",
-     "deadline": "2027-06-01",
+     "id": "eu-HORIZON-CL5-2027-02-D2-05",
+     "ref": "HORIZON-CL5-2027-02-D2-05",
+     "title": "Improvement of Adaptability, Flexibility and Efficiency of Existing Recycling Processes (BATT4EU Partnership)",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D2-05",
+     "opens": "2026-12-03",
+     "deadline": "2027-03-31",
      "kind": "EU call for proposals",
      "status": "open",
      "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-edfbb745-a5e4-463a-aca8-59e91b9a8e31-CN",
-     "ref": "edfbb745-a5e4-463a-aca8-59e91b9a8e31-CN",
-     "title": "Development, Implementation, Maintenance and Operation of financial IT Systems",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/edfbb745-a5e4-463a-aca8-59e91b9a8e31-CN",
-     "opens": "2026-09-24",
-     "deadline": "2026-12-11",
-     "kind": "EU tender",
-     "status": "open",
-     "programme": "2014 - 2020"
-    },
-    {
-     "source": "EU",
-     "id": "eu-ac967896-e1d7-4cab-b323-a05afbb9f4d3-CN",
-     "ref": "ac967896-e1d7-4cab-b323-a05afbb9f4d3-CN",
-     "title": "Multi-Component Security Monitoring System",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/ac967896-e1d7-4cab-b323-a05afbb9f4d3-CN",
-     "opens": "2026-10-15",
-     "deadline": "2026-12-22",
-     "kind": "EU tender",
-     "status": "open",
-     "programme": "2014 - 2020"
-    },
-    {
-     "source": "EU",
-     "id": "eu-2a09f946-1a8a-469a-af03-b39486eaa29e-CN",
-     "ref": "2a09f946-1a8a-469a-af03-b39486eaa29e-CN",
-     "title": "EU-Canada Digital Partnership",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/2a09f946-1a8a-469a-af03-b39486eaa29e-CN",
-     "opens": "2026-11-16",
-     "deadline": "2027-01-20",
-     "kind": "EU tender",
-     "status": "open",
-     "programme": "2014 - 2020"
-    },
-    {
-     "source": "EU",
-     "id": "eu-bb3c4eb1-173b-4e61-986b-5b49fbf1ec12-CN",
-     "ref": "bb3c4eb1-173b-4e61-986b-5b49fbf1ec12-CN",
-     "title": "Service FWC for the Provision of Satellite Communication, related Services and Supplies (26.ISE.JP.001)",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/bb3c4eb1-173b-4e61-986b-5b49fbf1ec12-CN",
-     "opens": "2026-10-22",
-     "deadline": "2027-01-22",
-     "kind": "EU tender",
-     "status": "open",
-     "programme": "2014 - 2020"
-    },
-    {
-     "source": "EU",
-     "id": "eu-81a86407-8937-495a-9684-5d92aad7a65d-CN",
-     "ref": "81a86407-8937-495a-9684-5d92aad7a65d-CN",
-     "title": "TESTING ADVANCED DATA-COLLECTION METHODS FOR LARGE-SCALE IMPACT ASSESSMENT OF EU-SUPPORTED MICROFINANCE AND SOCIAL ENTERPRISES",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/81a86407-8937-495a-9684-5d92aad7a65d-CN",
-     "opens": "2026-12-02",
-     "deadline": "2027-01-18",
-     "kind": "EU tender",
-     "status": "open",
-     "programme": "2014 - 2020"
-    },
-    {
-     "source": "EU",
-     "id": "eu-05c4eabb-8a91-438b-b0e2-7a907fc9c441-CN",
-     "ref": "05c4eabb-8a91-438b-b0e2-7a907fc9c441-CN",
-     "title": "06D30/2026/M034 – Bruxelles - Contrat-cadre de fourniture et installation d’équipements de signalétique",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/05c4eabb-8a91-438b-b0e2-7a907fc9c441-CN",
-     "opens": "2026-10-20",
-     "deadline": "2027-02-15",
-     "kind": "EU tender",
-     "status": "open",
-     "programme": "2014 - 2020"
-    },
-    {
-     "source": "EU",
-     "id": "eu-ERASMUS-EDU-2027-PCOOP-ENGO",
-     "ref": "ERASMUS-EDU-2027-PCOOP-ENGO",
-     "title": "Partnerships for Cooperation - Cooperation Partnerships in the field of education and training submitted by European NGOs",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-PCOOP-ENGO",
-     "opens": "2026-12-02",
-     "deadline": "2027-03-09",
-     "kind": "EU call for proposals",
-     "status": "open",
-     "programme": "43353764"
-    },
-    {
-     "source": "EU",
-     "id": "eu-362f2202-bbea-4713-b039-3946562a426d-CN",
-     "ref": "362f2202-bbea-4713-b039-3946562a426d-CN",
-     "title": "Multiple framework contract for the supply of ICT hardware, spare parts, accessories and associated services (SUPEPAAS)",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/362f2202-bbea-4713-b039-3946562a426d-CN",
-     "opens": "2026-10-20",
-     "deadline": "2026-12-07",
-     "kind": "EU tender",
-     "status": "open",
-     "programme": "2014 - 2020"
-    },
-    {
-     "source": "EU",
-     "id": "eu-ERASMUS-YOUTH-2027-PCOOP-ENGO",
-     "ref": "ERASMUS-YOUTH-2027-PCOOP-ENGO",
-     "title": "Partnerships for Cooperation - Cooperation Partnerships in the field of Youth submitted by European NGOs 2027",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-YOUTH-2027-PCOOP-ENGO",
-     "opens": "2026-12-02",
-     "deadline": "2027-03-09",
-     "kind": "EU call for proposals",
-     "status": "open",
-     "programme": "43353764"
     },
     {
      "source": "EU",
@@ -9457,30 +9433,6 @@
     },
     {
      "source": "EU",
-     "id": "eu-68bc4298-6356-4ac4-b90a-ebf22e138b47-CN",
-     "ref": "68bc4298-6356-4ac4-b90a-ebf22e138b47-CN",
-     "title": "Facility supporting Interreg NEXT programmes(2021-2027)and preparatory activities for the next MFF programming period on the EU’s ext. eastern and southern borders, in the framework of the ERDF,NDICI and CF for the use of TA. 2026CE160AT059",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/68bc4298-6356-4ac4-b90a-ebf22e138b47-CN",
-     "opens": "2026-10-13",
-     "deadline": "2026-12-04",
-     "kind": "EU tender",
-     "status": "open",
-     "programme": "2014 - 2020"
-    },
-    {
-     "source": "EU",
-     "id": "eu-8bad9bc2-6a84-4de4-a415-a4840c168680-CN",
-     "ref": "8bad9bc2-6a84-4de4-a415-a4840c168680-CN",
-     "title": "Provision of canteen, catering, cleaning and other related services",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8bad9bc2-6a84-4de4-a415-a4840c168680-CN",
-     "opens": "2026-11-11",
-     "deadline": "2026-12-15",
-     "kind": "EU tender",
-     "status": "open",
-     "programme": "2014 - 2020"
-    },
-    {
-     "source": "EU",
      "id": "eu-EuropeAid/188166/DD/ACT/UG",
      "ref": "EuropeAid/188166/DD/ACT/UG",
      "title": "Breaking Barriers, Building Futures: Enhancing Economic and Social Inclusion of Women and Girls in Uganda",
@@ -9490,6 +9442,294 @@
      "kind": "EU call for proposals",
      "status": "open",
      "programme": "111111"
+    },
+    {
+     "source": "EU",
+     "id": "eu-HORIZON-CL5-2027-02-D3-09",
+     "ref": "HORIZON-CL5-2027-02-D3-09",
+     "title": "Innovative technologies and solutions to improve wave and tidal energy systems",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-09",
+     "opens": "2026-12-03",
+     "deadline": "2027-03-31",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43108390"
+    },
+    {
+     "source": "EU",
+     "id": "eu-HORIZON-CL5-2027-02-D3-08",
+     "ref": "HORIZON-CL5-2027-02-D3-08",
+     "title": "Co-funding Strategic Energy Technology (SET) Plan renewable fuel value chains at EU, national, regional, and local level",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-08",
+     "opens": "2026-12-03",
+     "deadline": "2027-03-31",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43108390"
+    },
+    {
+     "source": "EU",
+     "id": "eu-ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+     "ref": "ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+     "title": "Capacity Building in Higher Education: Cross-Regional",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+     "opens": "2026-12-03",
+     "deadline": "2027-02-09",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43353764"
+    },
+    {
+     "source": "EU",
+     "id": "eu-HORIZON-CL5-2027-02-D3-10",
+     "ref": "HORIZON-CL5-2027-02-D3-10",
+     "title": "Renewable Energy Valleys in Africa to increase energy security and energy access in Africa",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-10",
+     "opens": "2026-12-03",
+     "deadline": "2027-03-31",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43108390"
+    },
+    {
+     "source": "EU",
+     "id": "eu-HORIZON-CL5-2027-02-D3-07",
+     "ref": "HORIZON-CL5-2027-02-D3-07",
+     "title": "Concentrated solar thermal systems for decarbonising industrial processes",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-07",
+     "opens": "2026-12-03",
+     "deadline": "2027-03-31",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43108390"
+    },
+    {
+     "source": "EU",
+     "id": "eu-HORIZON-CL5-2027-02-D3-24",
+     "ref": "HORIZON-CL5-2027-02-D3-24",
+     "title": "Large scale operational validation and upscaling of state-of-the-art (Generative) AI tools and models powering a next generation digital energy system",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-24",
+     "opens": "2026-12-03",
+     "deadline": "2027-03-31",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43108390"
+    },
+    {
+     "source": "EU",
+     "id": "eu-HORIZON-CL5-2027-02-D3-15",
+     "ref": "HORIZON-CL5-2027-02-D3-15",
+     "title": "Production technologies for solar photovoltaics beyond the state-of-the-art (EUPI-PV Partnership)",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-15",
+     "opens": "2026-12-03",
+     "deadline": "2027-03-31",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43108390"
+    },
+    {
+     "source": "EU",
+     "id": "eu-HORIZON-CL5-2027-02-D3-30",
+     "ref": "HORIZON-CL5-2027-02-D3-30",
+     "title": "Advancements in Direct Air Capture",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-30",
+     "opens": "2026-12-03",
+     "deadline": "2027-03-31",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43108390"
+    },
+    {
+     "source": "EU",
+     "id": "eu-ERASMUS-EDU-2027-CBHE-REGION-11",
+     "ref": "ERASMUS-EDU-2027-CBHE-REGION-11",
+     "title": "Capacity Building in Higher Education: Caribbean",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-11",
+     "opens": "2026-12-03",
+     "deadline": "2027-02-09",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43353764"
+    },
+    {
+     "source": "EU",
+     "id": "eu-HORIZON-CL5-2027-02-D2-06",
+     "ref": "HORIZON-CL5-2027-02-D2-06",
+     "title": "Sustainable and Competitive Cell Production Techniques for Lithium-ion And Sodium-ion Batteries (BATT4EU Partnership)",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D2-06",
+     "opens": "2026-12-03",
+     "deadline": "2027-03-31",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43108390"
+    },
+    {
+     "source": "EU",
+     "id": "eu-HORIZON-CL5-2027-02-D3-33",
+     "ref": "HORIZON-CL5-2027-02-D3-33",
+     "title": "Support to the SET Plan stakeholders’ groups in geothermal energy",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-33",
+     "opens": "2026-12-03",
+     "deadline": "2027-03-31",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43108390"
+    },
+    {
+     "source": "EU",
+     "id": "eu-ERASMUS-EDU-2027-CBHE-REGION-5a",
+     "ref": "ERASMUS-EDU-2027-CBHE-REGION-5a",
+     "title": "Capacity Building in Higher Education: Asia",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-5a",
+     "opens": "2026-12-03",
+     "deadline": "2027-02-09",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43353764"
+    },
+    {
+     "source": "EU",
+     "id": "eu-CREA-MEDIA-2027-FEST",
+     "ref": "CREA-MEDIA-2027-FEST",
+     "title": "European Festivals",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-FEST",
+     "opens": "2026-12-03",
+     "deadline": "2027-03-11",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43251814"
+    },
+    {
+     "source": "EU",
+     "id": "eu-ERASMUS-EDU-2027-CBHE-REGION-2",
+     "ref": "ERASMUS-EDU-2027-CBHE-REGION-2",
+     "title": "Capacity Building in Higher Education: Neighbourhood East",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-2",
+     "opens": "2026-12-03",
+     "deadline": "2027-02-09",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43353764"
+    },
+    {
+     "source": "EU",
+     "id": "eu-ERASMUS-EDU-2027-CBHE-REGION-3",
+     "ref": "ERASMUS-EDU-2027-CBHE-REGION-3",
+     "title": "Capacity Building in Higher Education: South Mediterranean",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-3",
+     "opens": "2026-12-03",
+     "deadline": "2027-02-09",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43353764"
+    },
+    {
+     "source": "EU",
+     "id": "eu-ERASMUS-EDU-2027-CBHE-REGION-6",
+     "ref": "ERASMUS-EDU-2027-CBHE-REGION-6",
+     "title": "Capacity Building in Higher Education: Central Asia",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-6",
+     "opens": "2026-12-03",
+     "deadline": "2027-02-09",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43353764"
+    },
+    {
+     "source": "EU",
+     "id": "eu-ERASMUS-EDU-2027-CBHE-REGION-7a",
+     "ref": "ERASMUS-EDU-2027-CBHE-REGION-7a",
+     "title": "Capacity Building in Higher Education: Middle East",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-7a",
+     "opens": "2026-12-03",
+     "deadline": "2027-02-09",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43353764"
+    },
+    {
+     "source": "EU",
+     "id": "eu-ERASMUS-EDU-2027-CBHE-REGION-9",
+     "ref": "ERASMUS-EDU-2027-CBHE-REGION-9",
+     "title": "Capacity Building in Higher Education: Sub-Saharan Africa",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-9",
+     "opens": "2026-12-03",
+     "deadline": "2027-02-09",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43353764"
+    },
+    {
+     "source": "EU",
+     "id": "eu-ERASMUS-EDU-2027-CBHE-REGION-8a",
+     "ref": "ERASMUS-EDU-2027-CBHE-REGION-8a",
+     "title": "Capacity Building in Higher Education: Pacific",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-8a",
+     "opens": "2026-12-03",
+     "deadline": "2027-02-09",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43353764"
+    },
+    {
+     "source": "EU",
+     "id": "eu-CREA-MEDIA-2027-FILMDIST",
+     "ref": "CREA-MEDIA-2027-FILMDIST",
+     "title": "European Film Distribution",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-FILMDIST",
+     "opens": "2026-12-03",
+     "deadline": "2027-04-08",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43251814"
+    },
+    {
+     "source": "EU",
+     "id": "eu-CREA-MEDIA-2027-TRAINING",
+     "ref": "CREA-MEDIA-2027-TRAINING",
+     "title": "Skills and Talent Development",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-MEDIA-2027-TRAINING",
+     "opens": "2026-12-03",
+     "deadline": "2027-03-11",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43251814"
+    },
+    {
+     "source": "EU",
+     "id": "eu-CREA-CULT-2027-EUPPA",
+     "ref": "CREA-CULT-2027-EUPPA",
+     "title": "European Union Prize for Performing Arts",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CREA-CULT-2027-EUPPA",
+     "opens": "2026-12-03",
+     "deadline": "2027-03-02",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43251814"
+    },
+    {
+     "source": "EU",
+     "id": "eu-ERASMUS-EDU-2027-CBHE-REGION-10",
+     "ref": "ERASMUS-EDU-2027-CBHE-REGION-10",
+     "title": "Capacity Building in Higher Education: Latin America",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-10",
+     "opens": "2026-12-03",
+     "deadline": "2027-02-09",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43353764"
+    },
+    {
+     "source": "EU",
+     "id": "eu-ERASMUS-EDU-2027-CBHE-REGION-1",
+     "ref": "ERASMUS-EDU-2027-CBHE-REGION-1",
+     "title": "Capacity Building in Higher Education: Western Balkans",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1",
+     "opens": "2026-12-03",
+     "deadline": "2027-02-09",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43353764"
     },
     {
      "source": "EU",
@@ -14605,36 +14845,12 @@
     },
     {
      "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-02-D2-06",
-     "ref": "HORIZON-CL5-2027-02-D2-06",
-     "title": "Sustainable and Competitive Cell Production Techniques for Lithium-ion And Sodium-ion Batteries (BATT4EU Partnership)",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D2-06",
-     "opens": "2026-12-03",
-     "deadline": "2027-03-31",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
      "id": "eu-HORIZON-CL5-2027-07-D3-17",
      "ref": "HORIZON-CL5-2027-07-D3-17",
      "title": "PV based electrification of the economy: Designing & optimising PV systems supporting industrial electrification and promoting participation in electricity markets (EUPI-PV Partnership)",
      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-17",
      "opens": "2027-08-04",
      "deadline": "2027-12-01",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-02-D3-10",
-     "ref": "HORIZON-CL5-2027-02-D3-10",
-     "title": "Renewable Energy Valleys in Africa to increase energy security and energy access in Africa",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-10",
-     "opens": "2026-12-03",
-     "deadline": "2027-03-31",
      "kind": "EU call for proposals",
      "status": "forthcoming",
      "programme": "43108390"
@@ -14713,30 +14929,6 @@
     },
     {
      "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-02-D3-07",
-     "ref": "HORIZON-CL5-2027-02-D3-07",
-     "title": "Concentrated solar thermal systems for decarbonising industrial processes",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-07",
-     "opens": "2026-12-03",
-     "deadline": "2027-03-31",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-02-D3-24",
-     "ref": "HORIZON-CL5-2027-02-D3-24",
-     "title": "Large scale operational validation and upscaling of state-of-the-art (Generative) AI tools and models powering a next generation digital energy system",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-24",
-     "opens": "2026-12-03",
-     "deadline": "2027-03-31",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
      "id": "eu-HORIZON-CL5-2027-07-D3-11",
      "ref": "HORIZON-CL5-2027-07-D3-11",
      "title": "Demonstration of hydropower technologies for efficient and forward-looking refurbishment of existing hydropower plants",
@@ -14782,229 +14974,13 @@
      "kind": "EU call for proposals",
      "status": "forthcoming",
      "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-07-D3-32",
-     "ref": "HORIZON-CL5-2027-07-D3-32",
-     "title": "Delivery of industrial CCUS clusters – Societal Readiness pilot",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-32",
-     "opens": "2027-08-04",
-     "deadline": "2027-12-01",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-05-D3-31",
-     "ref": "HORIZON-CL5-2027-05-D3-31",
-     "title": "Support to the implementation of an EU policy framework for CO2 transport and storage infrastructure",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-05-D3-31",
-     "opens": "2027-05-05",
-     "deadline": "2027-09-15",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-03-D5-18",
-     "ref": "HORIZON-CL5-2027-03-D5-18",
-     "title": "Enhanced electric operation and battery durability (ZEWT Partnership)",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-18",
-     "opens": "2026-12-15",
-     "deadline": "2027-04-14",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-03-D5-17",
-     "ref": "HORIZON-CL5-2027-03-D5-17",
-     "title": "Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-17",
-     "opens": "2026-12-15",
-     "deadline": "2027-04-14",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-05-D4-07",
-     "ref": "HORIZON-CL5-2027-05-D4-07",
-     "title": "Integrating circularity in LCA-based modelling frameworks for renovation of buildings (Built4People Partnership)",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-05-D4-07",
-     "opens": "2027-05-05",
-     "deadline": "2027-09-15",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-06-D6-04",
-     "ref": "HORIZON-CL5-2027-06-D6-04",
-     "title": "Holistic solutions for CCAM integration in critical scenarios (CCAM Partnership)",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-06-D6-04",
-     "opens": "2027-06-03",
-     "deadline": "2027-10-07",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-MSCA-2027-COFUND-01-01",
-     "ref": "HORIZON-MSCA-2027-COFUND-01-01",
-     "title": "MSCA COFUND 2027",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-COFUND-01-01",
-     "opens": "2026-12-08",
-     "deadline": "2027-04-06",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-03-D5-05",
-     "ref": "HORIZON-CL5-2027-03-D5-05",
-     "title": "Higher Voltage, Megawatt Charging System compatible, modular powertrain for Heavy Duty Vehicles (HDV) (2ZERO Partnership)",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-05",
-     "opens": "2026-12-15",
-     "deadline": "2027-04-14",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-02-D3-30",
-     "ref": "HORIZON-CL5-2027-02-D3-30",
-     "title": "Advancements in Direct Air Capture",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-30",
-     "opens": "2026-12-03",
-     "deadline": "2027-03-31",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-03-D5-03",
-     "ref": "HORIZON-CL5-2027-03-D5-03",
-     "title": "Data-driven circular economy for e-mobility ecosystem (2ZERO Partnership)",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-03",
-     "opens": "2026-12-15",
-     "deadline": "2027-04-14",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-05-D4-09",
-     "ref": "HORIZON-CL5-2027-05-D4-09",
-     "title": "Demonstration of industrial excess/waste heat conversion to mechanical or electrical power",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-05-D4-09",
-     "opens": "2027-05-05",
-     "deadline": "2027-09-15",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-03-D5-16",
-     "ref": "HORIZON-CL5-2027-03-D5-16",
-     "title": "Autonomous vessels in short sea shipping and inland waterways",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-16",
-     "opens": "2026-12-15",
-     "deadline": "2027-04-14",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-07-D3-28",
-     "ref": "HORIZON-CL5-2027-07-D3-28",
-     "title": "Community of practice - Data-Driven Decision-Making in Energy",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-28",
-     "opens": "2027-08-04",
-     "deadline": "2027-12-01",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-02-D3-15",
-     "ref": "HORIZON-CL5-2027-02-D3-15",
-     "title": "Production technologies for solar photovoltaics beyond the state-of-the-art (EUPI-PV Partnership)",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-02-D3-15",
-     "opens": "2026-12-03",
-     "deadline": "2027-03-31",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-07-D3-26",
-     "ref": "HORIZON-CL5-2027-07-D3-26",
-     "title": "Advanced Distribution Management Systems (ADSM) for more efficient and flexible distribution grids",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-26",
-     "opens": "2027-08-04",
-     "deadline": "2027-12-01",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-07-D3-16",
-     "ref": "HORIZON-CL5-2027-07-D3-16",
-     "title": "Industrial processes and equipment for innovative, reliable and scalable tandem technologies (EUPI-PV Partnership)",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-16",
-     "opens": "2027-08-04",
-     "deadline": "2027-12-01",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-07-D3-27",
-     "ref": "HORIZON-CL5-2027-07-D3-27",
-     "title": "Integrated Approaches for Retrofitting Infrastructures with Innovative Energy Storage Technologies",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-27",
-     "opens": "2027-08-04",
-     "deadline": "2027-12-01",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-HORIZON-CL5-2027-06-D6-11",
-     "ref": "HORIZON-CL5-2027-06-D6-11",
-     "title": "Enhancing Resilience and Accuracy in Positioning, Navigation, and Timing (PNT) Systems and e-conspicuity solutions",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-06-D6-11",
-     "opens": "2027-06-03",
-     "deadline": "2027-10-07",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
     }
    ]
   },
   "RI": {
    "ok": true,
-   "checked": "2026-12-02T20:23:37.640Z",
-   "updated": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
+   "updated": "2026-12-03T02:51:50.982Z",
    "count": 41,
    "items": [
     {
@@ -15462,8 +15438,8 @@
   },
   "eTenders": {
    "ok": true,
-   "checked": "2026-12-02T20:23:37.640Z",
-   "updated": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
+   "updated": "2026-12-03T02:51:50.982Z",
    "count": 300,
    "items": [
     {
@@ -19026,13 +19002,13 @@
  },
  "watch": {
   "cf-feas": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 405,
-   "fails": 33
+   "fails": 34
   },
   "cf-poc": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "aa4ac17b9361",
@@ -19043,18 +19019,18 @@
    "fails": 0
   },
   "cf-award": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
-   "hash": "34cc39a01f70",
-   "changed": "2026-12-02",
+   "hash": "60525041f100",
+   "changed": "2026-12-03",
    "since": "2026-11-24",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "ipp": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "b3a10c0b0a81",
@@ -19065,7 +19041,7 @@
    "fails": 0
   },
   "voucher": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "de6304c222f8",
@@ -19076,7 +19052,7 @@
    "fails": 0
   },
   "explore": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "bc4456f386fc",
@@ -19087,7 +19063,7 @@
    "fails": 0
   },
   "agile": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "da3ee3af37b7",
@@ -19098,7 +19074,7 @@
    "fails": 0
   },
   "rdi": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "0123fbf3b4e5",
@@ -19109,7 +19085,7 @@
    "fails": 0
   },
   "dtif": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "dc087667ed51",
@@ -19123,7 +19099,7 @@
    "fails": 0
   },
   "pssf": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "91f1ff2bd042",
@@ -19134,7 +19110,7 @@
    "fails": 0
   },
   "hpsu": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "63790fd90faa",
@@ -19145,7 +19121,7 @@
    "fails": 0
   },
   "gateways": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "e6a28d981f06",
@@ -19156,7 +19132,7 @@
    "fails": 0
   },
   "techcentres": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "cd4698f87000",
@@ -19167,13 +19143,13 @@
    "fails": 0
   },
   "eurostars": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 403,
-   "fails": 33
+   "fails": 34
   },
   "ri-invest": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "4e768816f6e2",
@@ -19184,7 +19160,7 @@
    "fails": 0
   },
   "ri-pathway": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "4e768816f6e2",
@@ -19195,18 +19171,18 @@
    "fails": 0
   },
   "ri-ent-fellow": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
-   "hash": "a3beef7012a4",
-   "changed": "2026-12-02",
+   "hash": "9c47828a19f0",
+   "changed": "2026-12-03",
    "since": "2026-11-24",
    "words": "open",
    "dates": [],
    "fails": 0
   },
   "ri-eps-pg": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "d18b6fb4af08",
@@ -19222,7 +19198,7 @@
    "fails": 0
   },
   "ri-societal": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "4e768816f6e2",
@@ -19233,7 +19209,7 @@
    "fails": 0
   },
   "ri-inspire": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "4e768816f6e2",
@@ -19244,7 +19220,7 @@
    "fails": 0
   },
   "ri-spinout": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "4e768816f6e2",
@@ -19255,7 +19231,7 @@
    "fails": 0
   },
   "ri-centres": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "a5c581401df6",
@@ -19266,7 +19242,7 @@
    "fails": 0
   },
   "ri-usi": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "4e768816f6e2",
@@ -19277,7 +19253,7 @@
    "fails": 0
   },
   "ri-spp": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "990a7c82f908",
@@ -19288,7 +19264,7 @@
    "fails": 0
   },
   "epsrc-ri": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "6ae838e900f0",
@@ -19299,7 +19275,7 @@
    "fails": 0
   },
   "ri-def": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "2a3d0d84092e",
@@ -19310,13 +19286,13 @@
    "fails": 0
   },
   "arc-ict": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 404,
-   "fails": 25
+   "fails": 26
   },
   "arc-health": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "141ab304c56b",
@@ -19327,7 +19303,7 @@
    "fails": 0
   },
   "arc-ther": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "67eac1b55831",
@@ -19338,7 +19314,7 @@
    "fails": 0
   },
   "ceadar": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "c430184a1f7d",
@@ -19349,7 +19325,7 @@
    "fails": 0
   },
   "eurohpc": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "3aec737eec5f",
@@ -19362,13 +19338,13 @@
    "fails": 0
   },
   "seai-rdd": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 403,
-   "fails": 33
+   "fails": 34
   },
   "seai-energise": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "b791010b888c",
@@ -19379,7 +19355,7 @@
    "fails": 0
   },
   "cetp": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "e74cb506fa03",
@@ -19390,18 +19366,18 @@
    "fails": 0
   },
   "gstp": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
-   "hash": "7891cee5a576",
-   "changed": "2026-12-02",
+   "hash": "65647d1b1dd6",
+   "changed": "2026-12-03",
    "since": "2026-11-25",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "tde": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "5f2e3712fb13",
@@ -19412,7 +19388,7 @@
    "fails": 0
   },
   "philab": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "8af4fb23fe9c",
@@ -19423,13 +19399,13 @@
    "fails": 0
   },
   "spark": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 403,
-   "fails": 33
+   "fails": 34
   },
   "esa-bic": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "7780cf1b4db4",
@@ -19440,7 +19416,7 @@
    "fails": 0
   },
   "artes": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "ecfc7195ac90",
@@ -19451,18 +19427,18 @@
    "fails": 0
   },
   "incubed": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
-   "hash": "5b553188b561",
-   "changed": "2026-12-02",
+   "hash": "72e65a65952d",
+   "changed": "2026-12-03",
    "since": "2026-11-24",
    "words": "open",
    "dates": [],
    "fails": 0
   },
   "edf-sme": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "7bb717f98e18",
@@ -19475,7 +19451,7 @@
    "fails": 0
   },
   "edip": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "0182d6f0c612",
@@ -19486,7 +19462,7 @@
    "fails": 0
   },
   "edf": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "f03a774fa054",
@@ -19497,7 +19473,7 @@
    "fails": 0
   },
   "def-eq": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "414448fa6516",
@@ -19508,7 +19484,7 @@
    "fails": 0
   },
   "eic-step-def": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "91d8b3f8283a",
@@ -19521,7 +19497,7 @@
    "fails": 0
   },
   "ei-dsr": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "52f9ff90722c",
@@ -19532,7 +19508,7 @@
    "fails": 0
   },
   "eic-path": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "54458da9f051",
@@ -19547,25 +19523,25 @@
    "fails": 0
   },
   "eic-trans": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 429,
-   "fails": 33
+   "fails": 34
   },
   "eic-acc": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 403,
-   "fails": 33
+   "fails": 34
   },
   "cl4": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 403,
-   "fails": 33
+   "fails": 34
   },
   "mera": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "ab3309af9641",
@@ -19576,19 +19552,19 @@
    "fails": 0
   },
   "msca-dn": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 404,
-   "fails": 33
+   "fails": 34
   },
   "msca-pf": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 404,
-   "fails": 33
+   "fails": 34
   },
   "msca-se": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "61f8b666c5b3",
@@ -19599,7 +19575,7 @@
    "fails": 0
   },
   "leo-feas": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "8d5a1b21b453",
@@ -19610,7 +19586,7 @@
    "fails": 0
   },
   "leo-prime": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "6b3fb61f0701",
@@ -19621,7 +19597,7 @@
    "fails": 0
   },
   "leo-exp": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "0bdbc1b2c5ed",
@@ -19632,7 +19608,7 @@
    "fails": 0
   },
   "rdtc": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "7f5d447b8801",
@@ -19643,7 +19619,7 @@
    "fails": 0
   },
   "kdb": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "dbdd833b6196",
@@ -19654,7 +19630,7 @@
    "fails": 0
   },
   "embark": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "c552edb0c7a2",
@@ -19665,7 +19641,7 @@
    "fails": 0
   },
   "seedcorn": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "8ef680649b62",
@@ -19676,18 +19652,18 @@
    "fails": 0
   },
   "fusion": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
-   "hash": "26830b716825",
-   "changed": "2026-12-02",
+   "hash": "93c495bdbafc",
+   "changed": "2026-12-03",
    "since": "2026-11-24",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "cost": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "e8c333a7fdae",
@@ -19698,7 +19674,7 @@
    "fails": 0
   },
   "eureka-net": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "dfbd4d9e8db4",
@@ -19709,13 +19685,13 @@
    "fails": 0
   },
   "eureka-smart": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 403,
-   "fails": 33
+   "fails": 34
   },
   "cl5-aero": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "9305e67453d4",
@@ -19726,7 +19702,7 @@
    "fails": 0
   },
   "cl4-space": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "17ac21f39946",
@@ -19737,7 +19713,7 @@
    "fails": 0
   },
   "cleanh2": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "337d69995306",
@@ -19750,7 +19726,7 @@
    "fails": 0
   },
   "eit-rm": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "c9a65653c000",
@@ -19761,7 +19737,7 @@
    "fails": 0
   },
   "ramp": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "50b7ca1d3059",
@@ -19774,7 +19750,7 @@
    "fails": 0
   },
   "i3": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "1bcc06c2eed4",
@@ -19785,7 +19761,7 @@
    "fails": 0
   },
   "interreg-nwe": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "05dae7a3f68e",
@@ -19796,7 +19772,7 @@
    "fails": 0
   },
   "interreg-aa": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "a2da326e0656",
@@ -19807,7 +19783,7 @@
    "fails": 0
   },
   "eudis-spinin": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "7911647f0fa2",
@@ -19818,31 +19794,31 @@
    "fails": 0
   },
   "hrb": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 403,
-   "fails": 6
+   "fails": 7
   },
   "cl1-health": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 403,
-   "fails": 18
+   "fails": 19
   },
   "ihi": {
-   "checked": "2026-12-02T20:23:37.640Z",
-   "ok": false,
-   "http": 403,
-   "fails": 11
-  },
-  "eit-health": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 403,
    "fails": 12
   },
+  "eit-health": {
+   "checked": "2026-12-03T02:51:50.982Z",
+   "ok": false,
+   "http": 403,
+   "fails": 13
+  },
   "bioinnovate": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "0687feafe431",
@@ -19853,7 +19829,7 @@
    "fails": 0
   },
   "marine-inst": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "cd5a9d6e0a84",
@@ -19866,18 +19842,18 @@
    "fails": 0
   },
   "t:t-13630": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
-   "hash": "cfca85224182",
-   "changed": null,
+   "hash": "6264e3337a7a",
+   "changed": "2026-12-03",
    "since": "2026-12-02",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "t:t-13660": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "555561a44d8b",
@@ -19888,7 +19864,7 @@
    "fails": 0
   },
   "t:t-13621": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "5107069ce1fc",
@@ -19899,7 +19875,7 @@
    "fails": 0
   },
   "t:t-13717": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "9697f411f770",
@@ -19910,7 +19886,7 @@
    "fails": 0
   },
   "t:t-13689": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "380fcbb122de",
@@ -19921,7 +19897,7 @@
    "fails": 0
   },
   "t:t-13761": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "0eea5d19c34f",
@@ -19932,7 +19908,7 @@
    "fails": 0
   },
   "t:t-gstp-cfp": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "e2b0aa94849e",
@@ -19943,7 +19919,7 @@
    "fails": 0
   },
   "t:t-gstp-derisk": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "e2b0aa94849e",
@@ -19954,7 +19930,7 @@
    "fails": 0
   },
   "t:t-bass-poc": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "02a56b07cebb",
@@ -19965,18 +19941,18 @@
    "fails": 0
   },
   "t:t-osip-disc": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
-   "hash": "d8e1f4399c2e",
-   "changed": "2026-12-02",
+   "hash": "ddb711e0aee5",
+   "changed": "2026-12-03",
    "since": "2026-11-25",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "t:t-osip-safety": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "2e2ad5bb4eb2",
@@ -19987,7 +19963,7 @@
    "fails": 0
   },
   "t:t-eum-destine": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "c868b0003309",
@@ -20000,7 +19976,7 @@
    "fails": 0
   },
   "t:t-eum-lidar": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "4a7e42f4843e",
@@ -20011,13 +19987,13 @@
    "fails": 0
   },
   "t:t-sbir": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 403,
-   "fails": 33
+   "fails": 34
   },
   "t:t-ri-cyber": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "1e88732e88d4",
@@ -20030,7 +20006,7 @@
    "fails": 0
   },
   "t:t-cleanav": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "c710d16203b7",
@@ -20041,7 +20017,7 @@
    "fails": 0
   },
   "t:t-eudis-hubs": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "c0ec4d232797",
@@ -20052,7 +20028,7 @@
    "fails": 0
   },
   "t:t-cern": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "8790c4ef1ad7",
@@ -20063,7 +20039,7 @@
    "fails": 0
   },
   "t:t-f4e": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "e230dc9da3e0",
@@ -20074,7 +20050,7 @@
    "fails": 0
   },
   "t:t-euspa": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "9f6f8fb1106b",
@@ -20085,7 +20061,7 @@
    "fails": 0
   },
   "t:t-etenders": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "80bd4cbabdbb",
@@ -20096,7 +20072,7 @@
    "fails": 0
   },
   "t:t-eso": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "89aceda59877",
@@ -20107,13 +20083,13 @@
    "fails": 0
   },
   "t:t-eda": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 403,
-   "fails": 33
+   "fails": 34
   },
   "t:t-tii": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "d2e23f4121a1",
@@ -20124,7 +20100,7 @@
    "fails": 0
   },
   "t:t-eirgrid": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "a939951462a2",
@@ -20135,7 +20111,7 @@
    "fails": 0
   },
   "t:t-gni": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "7f3382f95421",
@@ -20146,7 +20122,7 @@
    "fails": 0
   },
   "t:t-uisce": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "9378ce12ebfe",
@@ -20157,7 +20133,7 @@
    "fails": 0
   },
   "t:t-esb": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "4d6d73260ceb",
@@ -20168,7 +20144,7 @@
    "fails": 0
   },
   "t:t-erju": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "757d657c2bef",
@@ -20181,7 +20157,7 @@
    "fails": 0
   },
   "t:t-epa": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "e9a04e4dec5b",
@@ -20194,7 +20170,7 @@
    "fails": 0
   },
   "p:amber": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "e7719c2a6e6f",
@@ -20205,7 +20181,7 @@
    "fails": 0
   },
   "p:iform": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "92587183eef6",
@@ -20216,7 +20192,7 @@
    "fails": 0
   },
   "p:rinn-md": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "6c9521a1f7eb",
@@ -20227,7 +20203,7 @@
    "fails": 0
   },
   "p:rinn-en": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "e1a0cde2567d",
@@ -20238,7 +20214,7 @@
    "fails": 0
   },
   "p:icomp": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "7585b714a03d",
@@ -20249,7 +20225,7 @@
    "fails": 0
   },
   "p:imr": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "2995cbffacbf",
@@ -20260,7 +20236,7 @@
    "fails": 0
   },
   "p:seam": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "aff30dff0d7a",
@@ -20271,7 +20247,7 @@
    "fails": 0
   },
   "p:apt": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "7428e0bf9646",
@@ -20282,7 +20258,7 @@
    "fails": 0
   },
   "p:met": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "a35e71c7e2d7",
@@ -20293,18 +20269,18 @@
    "fails": 0
   },
   "p:tyndall": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
-   "hash": "5ee2e0573ace",
-   "changed": "2026-12-01",
+   "hash": "178f0f6fc123",
+   "changed": "2026-12-03",
    "since": "2026-11-25",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "p:ceadar": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "65c17a6570bc",
@@ -20315,7 +20291,7 @@
    "fails": 0
   },
   "p:eirecomp": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "11179853b97a",
@@ -20326,7 +20302,7 @@
    "fails": 0
   },
   "p:enbio": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "f1807027bc40",
@@ -20337,13 +20313,13 @@
    "fails": 0
   },
   "p:henkel": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "error": "fetch failed",
-   "fails": 33
+   "fails": 34
   },
   "p:ppi": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "83a76380c94d",
@@ -20354,19 +20330,19 @@
    "fails": 0
   },
   "p:realtra": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 404,
-   "fails": 33
+   "fails": 34
   },
   "p:ubotica": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 403,
-   "fails": 31
+   "fails": 32
   },
   "p:mbryonics": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "5543391b0ab7",
@@ -20377,7 +20353,7 @@
    "fails": 0
   },
   "p:esb": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "268a1b46802f",
@@ -20388,7 +20364,7 @@
    "fails": 0
   },
   "p:gdg": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "218c0cff4bcf",
@@ -20399,7 +20375,7 @@
    "fails": 0
   },
   "p:bsci": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "bca423923fcc",
@@ -20410,7 +20386,7 @@
    "fails": 0
   },
   "p:medtronic": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "4a4d3be75280",
@@ -20421,7 +20397,7 @@
    "fails": 0
   },
   "p:qub-acrg": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "bb05223f3efd",
@@ -20432,13 +20408,13 @@
    "fails": 0
   },
   "p:ulster-ecrc": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 403,
-   "fails": 33
+   "fails": 34
   },
   "p:ncc": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "9fe9760b7602",
@@ -20449,7 +20425,7 @@
    "fails": 0
   },
   "p:bristol-bci": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "a5d64d447114",
@@ -20460,7 +20436,7 @@
    "fails": 0
   },
   "p:imperial-cc": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "514a6de9803f",
@@ -20471,7 +20447,7 @@
    "fails": 0
   },
   "p:twi": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "8223e5f14dbb",
@@ -20482,7 +20458,7 @@
    "fails": 0
   },
   "p:ore": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "e2454e8e3935",
@@ -20493,7 +20469,7 @@
    "fails": 0
   },
   "p:amrc": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "7daace790d04",
@@ -20504,7 +20480,7 @@
    "fails": 0
   },
   "p:royce": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "dac8a6f44545",
@@ -20515,7 +20491,7 @@
    "fails": 0
   },
   "p:surrey-ssc": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "803c33de16ba",
@@ -20526,7 +20502,7 @@
    "fails": 0
   },
   "p:ifam": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "b626f5693423",
@@ -20537,7 +20513,7 @@
    "fails": 0
   },
   "p:iwes": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "06eff82c5350",
@@ -20548,7 +20524,7 @@
    "fails": 0
   },
   "p:ivw": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "ae47a583c024",
@@ -20559,7 +20535,7 @@
    "fails": 0
   },
   "p:dlr": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "0746f96d83f6",
@@ -20570,7 +20546,7 @@
    "fails": 0
   },
   "p:tudelft": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "bd225a389d0c",
@@ -20581,7 +20557,7 @@
    "fails": 0
   },
   "p:tno": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "9268e289675b",
@@ -20592,7 +20568,7 @@
    "fails": 0
   },
   "p:kuleuven": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "71e4c59acc1a",
@@ -20603,7 +20579,7 @@
    "fails": 0
   },
   "p:imdea": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "f1b29434b1ce",
@@ -20614,7 +20590,7 @@
    "fails": 0
   },
   "p:cidetec": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "1db295dcbbec",
@@ -20625,18 +20601,18 @@
    "fails": 0
   },
   "p:tecnalia": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
-   "hash": "5caeb4f8d7aa",
-   "changed": "2026-12-02",
+   "hash": "7cbc04555825",
+   "changed": "2026-12-03",
    "since": "2026-11-25",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "p:aimplas": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "1eeb299cb0c7",
@@ -20647,18 +20623,18 @@
    "fails": 0
   },
   "p:csem": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
-   "hash": "0801420707cb",
-   "changed": "2026-12-02",
+   "hash": "46b3386b2fd0",
+   "changed": "2026-12-03",
    "since": "2026-11-25",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "p:dtu-wind": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "47c0be3383a5",
@@ -20669,18 +20645,18 @@
    "fails": 0
   },
   "p:rise": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
-   "hash": "7737b6e0fb6d",
-   "changed": "2026-12-02",
+   "hash": "d1ac87ce4a9f",
+   "changed": "2026-12-03",
    "since": "2026-11-25",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "p:sintef": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "a824190ce1a2",
@@ -20691,7 +20667,7 @@
    "fails": 0
   },
   "p:twente": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "85022d5f137e",
@@ -20702,7 +20678,7 @@
    "fails": 0
   },
   "p:ise": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "4378839b8c00",
@@ -20713,7 +20689,7 @@
    "fails": 0
   },
   "p:airbus-ds": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "706379c77477",
@@ -20724,7 +20700,7 @@
    "fails": 0
   },
   "p:tas": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": true,
    "http": 200,
    "hash": "e2e0bfacd118",
@@ -20735,10 +20711,10 @@
    "fails": 0
   },
   "p:ohb": {
-   "checked": "2026-12-02T20:23:37.640Z",
+   "checked": "2026-12-03T02:51:50.982Z",
    "ok": false,
    "http": 404,
-   "fails": 33
+   "fails": 34
   }
  }
 }
