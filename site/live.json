@@ -1,21 +1,32 @@
 {
- "generated": "2026-12-11T08:15:22.874Z",
+ "generated": "2026-12-11T12:23:37.992Z",
  "sources": {
   "ESA": {
    "ok": true,
-   "checked": "2026-12-11T08:15:22.874Z",
-   "updated": "2026-12-11T08:15:22.874Z",
-   "count": 174,
+   "checked": "2026-12-11T12:23:37.992Z",
+   "updated": "2026-12-11T12:23:37.992Z",
+   "count": 173,
    "items": [
     {
      "source": "ESA",
-     "id": "esa-183826",
-     "ref": "1-13355",
-     "title": "SURVEY AND FEASIBILITY STUDY OF OPTICAL TECHNOLOGIES FOR THE L4 ENCELADUS LANDER EXPRO PLUS",
-     "summary": "ObjectivesTo perform a survey study and experimental tests of optical technologies to demonstrate the suitability of this technology for ranging and surface characterization in the frame of the L4-Enceladus mission.DescriptionOptical technologies (such as LIDAR systems) have proven their efficiency for ranging and hazard detection for terrestrial and space applications.This activity therefore aims performing a survey and feasibility study as well as experimental tests to demonstrate the suitabil",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/183826",
-     "opens": "2026-05-27",
-     "deadline": "2026-09-03",
+     "id": "esa-185947",
+     "ref": "1-13450",
+     "title": "DEVELOPMENT OF LOW-BARRIER DIODES AND MIXERS FOR PASSIVE SUB-THZ RADIOMETER ARRAYS - EXPRO PLUS",
+     "summary": "Objective: To develop low barrier Schottky diodes and mixers for passive remote sensing of the Earth's atmosphere, with a local oscillator power requirement less than 25% compared to a traditional GaAs mixer.Description: Traditional Gallium Arsenide mixers such as the one used for MetOp-SG Micro Wave Imager (MWI) and Micro Wave Sounder (MWS) and Ice Cloud Imager (ICI) instruments need few milliwatts of local oscillator (LO) power to reach optimal conversion efficiency and noise figure. For singl",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/185947",
+     "opens": "2026-06-25",
+     "deadline": "2026-09-09",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-181243",
+     "ref": "1-13224",
+     "title": "PROJECT SUPPORT EAC EVOLUTION - EXPRO+",
+     "summary": "The contractor shall provide project management support for the new EAC office building evolution project, including schedule, costand risk monitoring, coordination of stakeholders, and structured reporting. The services support ESA across all project phases while remaining non binding, with all decisions and approvals retained by ESA.",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/181243",
+     "opens": "2026-02-13",
+     "deadline": "2026-03-13",
      "kind": "Open tender"
     },
     {
@@ -27,6 +38,239 @@
      "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/189172",
      "opens": "2026-07-29",
      "deadline": "2026-11-02",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-199007",
+     "ref": "1-13788",
+     "title": "GREEK NATIONAL SATELLITE SPACE PROJECT P1.2 HR THERMAL MWIR SATELLITES",
+     "summary": "As part of the Greek National Satellite Space Project - Phase 2, the objective of this activity is the procurement of HR Thermal and MWIR satellite system is to provide day-and-night thermal sensing that fills the gap optical systems, such as heat signatures, fire fronts and energy assets. Specific use cases include: Border surveillance: Vessel detection, monitoring of borders Defence: Night-time ISR and persistent thermal surveillance (Armed Forces) Disaster Management: Early hot-spot detection",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/199007",
+     "opens": "2026-11-20",
+     "deadline": "2027-01-18",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-75540",
+     "ref": "1-12270",
+     "title": "IN-ORBIT EXPERIMENT OF A VLEO SATELLITE TO ENABLE PRECISE ORBITAL MODELLING AND SYSTEM SIZING (ARTES AT 3E.026) (ON DELEGATION REQUEST)",
+     "summary": "The objective of the activity is to develop high fidelity models to allow the mission design of satcom constellations in VLEO. An in-orbit experiment will be designed and manufactured to measure key geographically and time dependent atmospheric parameters (density, radiation, ionospheric, chemical composition etc..) as well as satellite flight parameters (including drag, solar cells efficiency, etc..). These measurements will enable the precise modelling of VLEO systems (incl. orbital mechanics,",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/75540",
+     "opens": null,
+     "deadline": null,
+     "kind": "Intended tender",
+     "price": "> 500 KEURO"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-187959",
+     "ref": "1-13547",
+     "title": "WORLD AGENTIC ENGINE - WAE",
+     "summary": "Europe has built world leading Earth Observation (EO) infrastructures, but today's exploitation paradigm remains fragmented and focused on data pipelines rather than integrated intelligence. As a result, transforming EO data into actionable insights is slow, difficult to scale, and poorly aligned with the needs of non space industries. Meanwhile, global digital leaders are advancing rapidly with geospatial foundation models, world models and agentic AI systems that reason across heterogeneous da",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/187959",
+     "opens": "2026-06-25",
+     "deadline": "2026-09-02",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-58183",
+     "ref": "1-11696",
+     "title": "LEO-PNT END-TO-END IN-ORBIT DEMONSTRATION",
+     "summary": "As part of the Component 1 (LEO-PNT) of the Future NAV Programme the activity includes a turn-key solution with phases B/C/D/E/F ofa Positioning, Navigation and Timing (PNT) In-Orbit Services Demonstration in Low Earth Orbit, including the definition and development of space segment (PNT payloads in small constellation) and related test user segment, the associated system engineering activities, the launch, ground segment and operations, experimentation, and eventually the services demonstration",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/58183",
+     "opens": "2023-06-20",
+     "deadline": "2023-11-03",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-190753",
+     "ref": "1-13613",
+     "title": "ESTABLISHMENT OF A GREENHOUSE GAS EMISSIONS BASELINE FOR THE EUROPEAN SPACE SECTOR - EXPRO+",
+     "summary": "The aim of this activity is to establish a robust and validated greenhouse gas emissions baseline for the European space sector in support of ESA's broader decarbonisation roadmap. The work includes defining the sector scope and system boundaries, developing a harmonised accounting methodology, collecting and consolidating data from relevant stakeholders, quantifying emissions for a referenceyear, validating results, and preparing outputs that can directly inform future decarbonisation actions, ",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/190753",
+     "opens": "2026-09-03",
+     "deadline": "2026-10-19",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-196616",
+     "ref": "1-13573",
+     "title": "REFERENCE PROGRAMMABLE OSCILLATOR CHIP FOR TELECOM APPLICATIONS (ARTES AT 5C.541) - EXPRO+ (RE-ISSUE)",
+     "summary": "Objective: The activity objective is to design, manufacturing and test a high-performance programmable reference oscillator basedon microelectromechanical (MEMS) resonator operating in the 10 - 500 MHz range to serve as a reference oscillator or to attend directly as local oscillator the lower frequency range for telecom application.Targeted Improvements: - Enabling a European or Canadian source of a MEMS oscillator chip suitable for system on chip (SoC) integration.- Size, weight and power redu",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/196616",
+     "opens": "2026-10-09",
+     "deadline": "2026-12-10",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-58028",
+     "ref": "1-11691",
+     "title": "EO PLATFORM INTEROPERABLE BUILDING BLOCK EVOLUTION FRAMEWORK - COORDINATION",
+     "summary": "Cloud-based platforms have proven to be an essential cornerstone for a paradigm shift in Earth Observation (EO), suitable to allow science and application initiatives to efficiently manage the huge volume of data availability in a \"bring-the-user-to-the-data\" paradigm. This paradigm has been demonstrated to be a critical enabler of innovation and acceleration, which in the European context needs to leverage a fragmented cloud and platform ecosystem, developed with a multitude of industrial and p",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/58028",
+     "opens": "2023-04-14",
+     "deadline": "2023-06-06",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-196609",
+     "ref": "1-13735",
+     "title": "S3-SW-09 D3S END-TO-END SIMULATOR AND CONSTELLATION DESIGN",
+     "summary": "This activity aims to provide a key enabling tool to support the design and implementation planning of ESA's Distributed Space Weather Sensor System (D3S). The first part of the activity focuses on the development of a generic end-to-end mission simulator capableof assessing the performance of distributed space weather sensing architectures. The second part leverages the developed simulator to investigate and optimise the design of a Low Earth Orbit (LEO) constellation for space weather monitori",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/196609",
+     "opens": null,
+     "deadline": null,
+     "kind": "Intended tender",
+     "price": "> 500 KEURO"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-184835",
+     "ref": "1-13412",
+     "title": "HIGHLY EFFICIENT, ULTRA-COMPACT SOLAR ARRAY EXPRO+",
+     "summary": "Objective: To develop solar arrays capable of high power (10s of kW) maximising figures of merit in terms of W/kg and W/m3, and develop dedicated deployment mechanisms to be used on planetary/lunar surfaces.Description: Exploration missions are going to requirehigh power but at the same time it is going to have strong limitations in volume and mass for the solar generator subsystem. Therefore, new innovative concepts must be developed to increase significantly the power per stowed volume. This a",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/184835",
+     "opens": "2026-06-22",
+     "deadline": "2026-08-25",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-197642",
+     "ref": "1-13753",
+     "title": "GREEK NATIONAL SATELLITE SPACE PROJECT - SPACE DOMAIN AWARENESS IN-ORBIT SERVICING (ISOS) PILLAR 2 - PHASE A/B1",
+     "summary": "As part of the Greek National Satellite Space Project - Phase 2, the objective of this activity is the procurement of Phase A/B1 for an In-Orbit Demonstration (IOD) mission aimed at the development and in-space demonstration of a flexible small-satellite platformenabling future In-Space Servicing, Assembly and Manufacturing (ISAM) missions.The mission shall demonstrate autonomous rendezvous,inspection and close-proximity operations (CPO) capabilities in orbit, while supporting the development of",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/197642",
+     "opens": "2026-11-13",
+     "deadline": "2026-12-29",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-178332",
+     "ref": "1-13085",
+     "title": "S2-SW-10: CANADIAN PARTICIPATION IN THE ESA SPACE WEATHER SERVICE NETWORK FEASIBILITY STUDY",
+     "summary": "This feasibility study shall analyse Canadian space weather assets including measurement, modelling and service provision capabilities and carry out initial pre-developments demonstrating these assets potential incorporation into the ESA Space Weather Service Network. Assets providing data access to be reviewed shall include both space and ground-based sensors along with data archives and repositories.Available assets shall be reviewed in terms of the Space Safety Programme's space weather custo",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/178332",
+     "opens": "2026-10-28",
+     "deadline": "2027-01-21",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-43565",
+     "ref": "1-11408",
+     "title": "EO PNRR IRIDE PROJECT ENGINEERING SUPPORT TO IT-PNRR EO ACTIVITIES",
+     "summary": "According to the \"Arrangement for ESA's Assistance to the Italian National Project concerning Earth Observation and Space Transportation\", ESA/LEG/525 Paris, 22 December 2021, ESA will provide technical assistance to the Presidency of Council of Ministries of theItalian Republic for the swift implementation of the Italian \"Piano Nazionale di Ripresa e Resilienza\" (hereinafter also IT PNRR), in the domain of Earth Observation and Space Transportation.In providing the technical assistance, ESA wil",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/43565",
+     "opens": "2022-06-09",
+     "deadline": "2022-07-22",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-200279",
+     "ref": "1-13693",
+     "title": "NAVISP EL1-118: ON DEMAND PNT SERVICES DURING CRISIS - EXPRO+ (RE-ISSUE)",
+     "summary": "This activity investigates concepts for providing on-demand PNT services during crises by leveraging satellite communication systems. It aims to support continuity of positioning, navigation, and timing when terrestrial infrastructures fail due to natural disasters or humanitarian emergencies. The study will identify relevant use cases, define system concepts and requirements, and assess feasibility through preliminary designs. It will also demonstrate key components and functions via small-scal",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/200279",
+     "opens": "2026-12-11",
+     "deadline": "2027-01-25",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-197643",
+     "ref": "1-13758",
+     "title": "GREEK NATIONAL SATELLITE SPACE PROJECT P1.1 SENSING LAYER: VHR RGB-NIR OPTICAL SATELLITES",
+     "summary": "As part of the Greek National Satellite Space Project - Phase 2, the objective of this activity is the procurement of the VHR RGB-NIR optical satellites is to establish a sub metric optical imagery system serving security, civil and economic users on a daily basis over Greek territory and sub-24h over the Mediterranean. Specific use cases include: Border defence: VHR imagery for border surveillance and ISR (e.g., Hellenic Police, Armed Forces); Maritime: Vessel identification and maritime patrol",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/197643",
+     "opens": "2026-11-11",
+     "deadline": "2026-12-23",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-193149",
+     "ref": "1-13672",
+     "title": "USER MANAGEMENT SERVICE (UM-SER)",
+     "summary": "The User Management Service contract will encompass a comprehensive suite of offeringsdesigned to support and enhance user interactions and experience for ESA and Third PartyEO Missions.This service contract aims at integrating the User Communication and Information Portaltogether with the User Management functions, covered in the past by separate contracts,whereby ensuring autonomy to Industry in designing and using communication tools asadditional instrument to reach and stimulate a dynamic an",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/193149",
+     "opens": "2026-10-16",
+     "deadline": "2026-12-10",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-142644",
+     "ref": "1-12676",
+     "title": "IAP.FS.OT.015 COMMERCIAL APPLICATIONS OF SPACE WEATHER DATA FS - EXPRO+",
+     "summary": "The purpose of this Invitation to Tender is to support the assessment of the technical and economic viability of commercial services that leverage space weather data, for the protection of infrastructure and services on Earth. Industrial sectors and use-cases tob e evaluated include a subset within energy, aviation, railway, insurance and/or others duly justified by the Bidder.",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/142644",
+     "opens": "2025-02-20",
+     "deadline": "2025-05-16",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-156741",
+     "ref": "1-12842",
+     "title": "SECONDARY HEAT EXCHANGER FOR COMBUSTION CHAMBER COOLING OF ROCKET ENGINES - EXPRO+",
+     "summary": "The objective of this activity is to develop a cooling approach for steady state rocket engines to enable the use of more cost-effective materials. This should be achieved with the use of secondary heat exchange.Currently only two cooling approaches are used forrocket motor chamber design. Direct regenerative cooling with the propellants or much simpler radiative cooling. Regenerative cooling recovers energy lost in the radiative approach and offers both higher performance and, wider material op",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/156741",
+     "opens": "2026-10-02",
+     "deadline": "2026-11-16",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-199004",
+     "ref": "1-13794",
+     "title": "JOINT STUDY ON LONG-TERM SPACE-BASED EARTH OBSERVATION TECHNOLOGY ROADMAPS (LENS)",
+     "summary": "This study is a joint initiative of ESA through its ERS EO Programme, Element 1 and the European Defence Agency (EDA) aimed at identifying strategic and technology gaps in defence-related Earth Observation and defining recommendations for a subsequent critical EOtechnology development roadmap towards 2040 and beyond. The study will identify key research and development priorities supporting long-term European space-based Earth Observation capabilities for defence applications, while maximising s",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/199004",
+     "opens": "2026-11-27",
+     "deadline": "2027-01-25",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-182241",
+     "ref": "1-13278",
+     "title": "EFC3 - WORK ORDER - SCIENCE ADMINISTRATIVE ASSISTANT SUPPORT SERVICE",
+     "summary": "Administrative Support service for within the Science Directorate. The Secretarial and Administrative Support Service shall providesupport to all organisational Science entities (Departments, Divisions, Services, Offices, and Units) based in ESTEC, Netherlands, ESAC, Spain and HQ, France.Standard administrative tasks are complemented by specific tasks to cope with the peculiarities of the Directorate of Science and its Departments or Offices.",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/182241",
+     "opens": "2026-04-02",
+     "deadline": "2026-05-22",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-185109",
+     "ref": "1-13419",
+     "title": "NOVEL METROLOGY SYSTEM FOR VERY LARGE DEPLOYABLE OR SEGMENTED ULTRASTABLE TELESCOPE EXPRO+",
+     "summary": "Objective: To develop a real-time in-orbit optomechanical metrology system enabling very large segmented or distributed aperture telescopes and their in-orbit active correction and control.Description: In 2040, progress in astro architecture and in-orbit manufacturing and integration could enable the affordable construction of very large telescopes based on either filled apertures with a large number of segments or sparse sub apertures with large numbers of distributed mirrors. These very large ",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/185109",
+     "opens": "2026-07-13",
+     "deadline": "2026-09-30",
+     "kind": "Open tender"
+    },
+    {
+     "source": "ESA",
+     "id": "esa-183826",
+     "ref": "1-13355",
+     "title": "SURVEY AND FEASIBILITY STUDY OF OPTICAL TECHNOLOGIES FOR THE L4 ENCELADUS LANDER EXPRO PLUS",
+     "summary": "ObjectivesTo perform a survey study and experimental tests of optical technologies to demonstrate the suitability of this technology for ranging and surface characterization in the frame of the L4-Enceladus mission.DescriptionOptical technologies (such as LIDAR systems) have proven their efficiency for ranging and hazard detection for terrestrial and space applications.This activity therefore aims performing a survey and feasibility study as well as experimental tests to demonstrate the suitabil",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/183826",
+     "opens": "2026-05-27",
+     "deadline": "2026-09-03",
      "kind": "Open tender"
     },
     {
@@ -408,17 +652,6 @@
     },
     {
      "source": "ESA",
-     "id": "esa-43565",
-     "ref": "1-11408",
-     "title": "EO PNRR IRIDE PROJECT ENGINEERING SUPPORT TO IT-PNRR EO ACTIVITIES",
-     "summary": "According to the \"Arrangement for ESA's Assistance to the Italian National Project concerning Earth Observation and Space Transportation\", ESA/LEG/525 Paris, 22 December 2021, ESA will provide technical assistance to the Presidency of Council of Ministries of theItalian Republic for the swift implementation of the Italian \"Piano Nazionale di Ripresa e Resilienza\" (hereinafter also IT PNRR), in the domain of Earth Observation and Space Transportation.In providing the technical assistance, ESA wil",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/43565",
-     "opens": "2022-06-09",
-     "deadline": "2022-07-22",
-     "kind": "Open tender"
-    },
-    {
-     "source": "ESA",
      "id": "esa-198248",
      "ref": "1-13778",
      "title": "DUAL-BAND (X/KA), 2-AXIS, STEERABLE ANTENNA POINTING MECHANISM FOR A MARS ORBITER (E4EX-028) - EXPRO PLUS",
@@ -448,17 +681,6 @@
      "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/197006",
      "opens": "2026-11-05",
      "deadline": "2027-02-01",
-     "kind": "Open tender"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-58183",
-     "ref": "1-11696",
-     "title": "LEO-PNT END-TO-END IN-ORBIT DEMONSTRATION",
-     "summary": "As part of the Component 1 (LEO-PNT) of the Future NAV Programme the activity includes a turn-key solution with phases B/C/D/E/F ofa Positioning, Navigation and Timing (PNT) In-Orbit Services Demonstration in Low Earth Orbit, including the definition and development of space segment (PNT payloads in small constellation) and related test user segment, the associated system engineering activities, the launch, ground segment and operations, experimentation, and eventually the services demonstration",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/58183",
-     "opens": "2023-06-20",
-     "deadline": "2023-11-03",
      "kind": "Open tender"
     },
     {
@@ -570,17 +792,6 @@
      "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/154845",
      "opens": "2025-05-27",
      "deadline": "2025-07-10",
-     "kind": "Open tender"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-197643",
-     "ref": "1-13758",
-     "title": "GREEK NATIONAL SATELLITE SPACE PROJECT P1.1 SENSING LAYER: VHR RGB-NIR OPTICAL SATELLITES",
-     "summary": "As part of the Greek National Satellite Space Project - Phase 2, the objective of this activity is the procurement of the VHR RGB-NIR optical satellites is to establish a sub metric optical imagery system serving security, civil and economic users on a daily basis over Greek territory and sub-24h over the Mediterranean. Specific use cases include: Border defence: VHR imagery for border surveillance and ISR (e.g., Hellenic Police, Armed Forces); Maritime: Vessel identification and maritime patrol",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/197643",
-     "opens": "2026-11-11",
-     "deadline": "2026-12-23",
      "kind": "Open tender"
     },
     {
@@ -839,18 +1050,6 @@
     },
     {
      "source": "ESA",
-     "id": "esa-75540",
-     "ref": "1-12270",
-     "title": "IN-ORBIT EXPERIMENT OF A VLEO SATELLITE TO ENABLE PRECISE ORBITAL MODELLING AND SYSTEM SIZING (ARTES AT 3E.026) (ON DELEGATION REQUEST)",
-     "summary": "The objective of the activity is to develop high fidelity models to allow the mission design of satcom constellations in VLEO. An in-orbit experiment will be designed and manufactured to measure key geographically and time dependent atmospheric parameters (density, radiation, ionospheric, chemical composition etc..) as well as satellite flight parameters (including drag, solar cells efficiency, etc..). These measurements will enable the precise modelling of VLEO systems (incl. orbital mechanics,",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/75540",
-     "opens": null,
-     "deadline": null,
-     "kind": "Intended tender",
-     "price": "> 500 KEURO"
-    },
-    {
-     "source": "ESA",
      "id": "esa-182906",
      "ref": "1-13299",
      "title": "EFC3 WORK ORDER SERVICE SUPPORT TO ADVANCED CONCEPTS AND STUDIES OFFICE SYSTEM EFC3-TEC-SYS-0-008",
@@ -859,18 +1058,6 @@
      "opens": "2026-05-15",
      "deadline": "2026-06-24",
      "kind": "Open tender"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-200279",
-     "ref": "1-13693",
-     "title": "NAVISP EL1-118: ON DEMAND PNT SERVICES DURING CRISIS - EXPRO+ (RE-ISSUE)",
-     "summary": "This activity investigates concepts for providing on-demand PNT services during crises by leveraging satellite communication systems. It aims to support continuity of positioning, navigation, and timing when terrestrial infrastructures fail due to natural disasters or humanitarian emergencies. The study will identify relevant use cases, define system concepts and requirements, and assess feasibility through preliminary designs. It will also demonstrate key components and functions via small-scal",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/200279",
-     "opens": null,
-     "deadline": null,
-     "kind": "Intended tender",
-     "price": "200-500 KEURO"
     },
     {
      "source": "ESA",
@@ -1363,17 +1550,6 @@
     },
     {
      "source": "ESA",
-     "id": "esa-199007",
-     "ref": "1-13788",
-     "title": "GREEK NATIONAL SATELLITE SPACE PROJECT P1.2 HR THERMAL MWIR SATELLITES",
-     "summary": "As part of the Greek National Satellite Space Project - Phase 2, the objective of this activity is the procurement of HR Thermal and MWIR satellite system is to provide day-and-night thermal sensing that fills the gap optical systems, such as heat signatures, fire fronts and energy assets. Specific use cases include: Border surveillance: Vessel detection, monitoring of borders Defence: Night-time ISR and persistent thermal surveillance (Armed Forces) Disaster Management: Early hot-spot detection",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/199007",
-     "opens": "2026-11-20",
-     "deadline": "2027-01-18",
-     "kind": "Open tender"
-    },
-    {
-     "source": "ESA",
      "id": "esa-196296",
      "ref": "1-13725",
      "title": "AI-REACT - ARTIFICIAL INTELLIGENCE READINESS EVALUATION AND ASSESSMENT FOR EARTH SCIENCE CHALLENGES AND OPPORTUNITIES - EXPRO PLUS",
@@ -1496,183 +1672,47 @@
     },
     {
      "source": "ESA",
-     "id": "esa-197646",
-     "ref": "1-13750",
-     "title": "SUSTAINABLE 3D-PRINTED ACTIVE AND PASSIVE RF COMPONENTS FOR ANTENNA ARRAY APPLICATIONS - EXPRO+",
-     "summary": "Objective:To develop and demonstrate 3D-printed active and passive RF components for L-band antenna arrayapplications, enabling more sustainable manufacturing and system integration.Description:The environmental impact of space activities is receiving increasing attention across the European spacesector. In line with ESA's Ecodesign Policy, future missions are expected to assess their environmentalfootprint through Life Cycle Assessment (LCA) and identify and implement solutions that reduce reso",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/197646",
-     "opens": "2026-12-07",
-     "deadline": "2027-02-01",
+     "id": "esa-200543",
+     "ref": "5-50206",
+     "title": "EMBODIED INTELLIGENCE DISCOVERY CAMPAIGN - STUDIES ACTIVITIES - RESTRICTED CALL FOR PROPOSALS",
+     "summary": "",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/200543",
+     "opens": "2026-12-11",
+     "deadline": "2027-01-21",
      "kind": "Open tender"
     },
     {
      "source": "ESA",
-     "id": "esa-185695",
-     "ref": "1-13422",
-     "title": "PHOTON COUNTING VIS DETECTORS EXPRO+",
-     "summary": "Objective: To develop and mature architectures for photon counting pixelated detectors in the visible range.Description: The trend of improving readout noise performance has approached the threshold where high performance imaging detectors can count the number of photoelectrons collected in each sampling period. This ultimate performance limit allows the contribution of readout noise to be entirely removed, eliminating a contribution to the signal to noise budget of instruments. In this activity",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/185695",
-     "opens": "2026-05-12",
-     "deadline": "2026-06-24",
+     "id": "esa-200538",
+     "ref": "5-50205",
+     "title": "EMBODIED INTELLIGENCE DISCOVERY CAMPAIGN - EARLY TECHNOLOGY DEVELOPMENT ACTIVITIES - RESTRICTED FIXED CALL FOR PROPOSALS",
+     "summary": "",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/200538",
+     "opens": "2026-12-11",
+     "deadline": "2027-01-21",
      "kind": "Open tender"
     },
     {
      "source": "ESA",
-     "id": "esa-189181",
-     "ref": "1-13571",
-     "title": "VERY LARGE AND MODULAR SOLAR ARRAYS FOR IN-ORBIT ROBOTIC ASSEMBLY - EXPRO+",
-     "summary": "Objective: To develop and manufacture a robotic testbed to demonstrate the modular solar arrays robotic assembly, and validate the functionality in a laboratory environment, validating solar array modules design, and mechanical/electrical interfaces.Description: The activity aim is to develop a very large and modular solar array that is suitable to power very large space structures and thatcan be assembled in orbit. The design of the solar array and process of manufacturing on-ground shall be de",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/189181",
-     "opens": "2026-09-30",
-     "deadline": "2026-11-12",
+     "id": "esa-56123",
+     "ref": "4-40002",
+     "title": "GSTP ELEMENT 1: DEVELOP: PREPARATION OF ENABLING SPACE TECHNOLOGIES AND BUILDING BLOCKS - STANDARD CALL FOR PROPOSAL",
+     "summary": "The European Space Agency (\"the Agency\" or \"ESA\") invites you to submit a Proposal under the General Support Technology Programme, Element 1: \"Preparation of enabling space technologies and building blocks''The aim is to prepare and to develop enabling capabilities and the associated building blocks for space related systems and the associated sub-systems. An additional aim is to allow the targeted and coordinated development of the capabilities and building blocks (i.e. among academia and indus",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/56123",
+     "opens": "2023-03-21",
+     "deadline": "2027-12-31",
      "kind": "Open tender"
     },
     {
      "source": "ESA",
-     "id": "esa-23552",
-     "ref": "1-11069",
-     "title": "PHASE 0/A SYSTEM STUDIES OF THE WIVERN MISSION",
-     "summary": "Wivern - short for wind velocity radar nephoscope - is the only mission in the world that would measure wind in clouds, and deliverprofiles of rain, snow and ice water. Carrying a dual-polarisation, conically scanning 94 GHz Doppler radar, the mission would benefit the prediction of high-impact weather and hazard warnings for weather forecast models and contribute to the climate record of cloud and precipitation profiling. The procurement in subject includes the Phase 0 system studies and Phase ",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/23552",
-     "opens": "2021-12-13",
-     "deadline": "2022-03-04",
+     "id": "esa-180600",
+     "ref": "4-40034",
+     "title": "PROOF OF CONCEPT STUDIES/PILOT PROJECTS IN ACCESS BASS - DOWNSTREAM APPLICATIONS - STANDARD CALL FOR PROPOSALS",
+     "summary": "The ACCESS (Accelerating Commercialisation and Competitiveness of the European Space Sector) programme helps companies develop innovative commercial products and services that strengthen European competitiveness in both space and non-space markets. It fosters a diverse and dynamic space ecosystem, ensuring that the benefits of commercialisation reach all Participating States.Business Applications and Space Solutions (BASS) is the element of ACCESS programme specifically designed to accelerate th",
+     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/180600",
+     "opens": "2025-12-23",
+     "deadline": "2027-01-27",
      "kind": "Open tender"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-182901",
-     "ref": "1-13321",
-     "title": "AI SUPERVISED PROPULSION SYSTEM FOR HIGH PRECISION FORMATION FLYING - EXPRO+",
-     "summary": "Objective: To design (including the algorithm definition), implement and test an AI learning machine, deriving optimised thruster input parameter commands, based on received signals from the AOCS/Payload sensors.Description: High precision formation flying is a design solution for some of the very demanding high precision observation missions like gravity observation missions, distributed synthesised antennas in LEO or space based multi-spacecraft telescopes. In such missions, the AOCS of the sp",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/182901",
-     "opens": "2026-06-05",
-     "deadline": "2026-08-24",
-     "kind": "Open tender"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-70920",
-     "ref": "1-12070",
-     "title": "SENTINEL-1 NEXT GENERATION PHASES B2/C/D/E1",
-     "summary": "The Sentinel-1 Next Generation will guarantee the continuity from the first generation, therefore, dedicated to day-and-night monitoring of land, ice and oceans, and responding to Emergency Management services. With respect to the first generation, the Next Generation will provide enhanced performance and so improving the servicing to the existing applications, as well as enabling new services, related to: soil moisture, land cover mapping, crop type and status discrimination, forest type and fo",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/70920",
-     "opens": "2024-02-19",
-     "deadline": "2025-02-07",
-     "kind": "Open tender"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-200046",
-     "ref": "1-13818",
-     "title": "MICROWAVE CHANNELISER BASED ON PHOTONIC INTEGRATED TECHNOLOGY - EXPRO PLUS",
-     "summary": "Microwave (MW) radiometers are essential instruments in Earth observation for the retrieval of atmospheric and surface parameters.Future instruments increasingly require operation over multiple frequency bands, a larger number of channels, improved flexibility in the definition of the spectral response, and enhanced robustness against radio-frequency interference.Conventional receiver front-ends are generally based on MW filtering and frequency-conversion components for each frequency band or gr",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/200046",
-     "opens": null,
-     "deadline": null,
-     "kind": "Intended tender",
-     "price": "200-500 KEURO"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-200047",
-     "ref": "1-13817",
-     "title": "PHASE SYNCHRONIZATION FOR BISTATIC AND MULTISTATIC SAR - EXPRO PLUS",
-     "summary": "Distributed SAR missions are becoming an increasingly attractive solution for future Earth observation systems. By distributing transmitting and receiving functions across multiple spacecraft, bistatic and multistatic architectures can provide improved spatial coverage, flexible interferometric baselines, enhanced revisit capabilities and new observation geometries that are difficult or impossible to achieve with conventional monostatic missions. Recent missions and mission concepts such as TanD",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/200047",
-     "opens": null,
-     "deadline": null,
-     "kind": "Intended tender",
-     "price": "200-500 KEURO"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-194888",
-     "ref": "1-13693",
-     "title": "TO BE REISSUED",
-     "summary": "This activity investigates concepts for providing on-demand PNT services during crises by leveraging satellite communication systems. It aims to support continuity of positioning, navigation, and timing when terrestrial infrastructures fail due to natural disasters or humanitarian emergencies. The study will identify relevant use cases, define system concepts and requirements, and assess feasibility through preliminary designs. It will also demonstrate key components and functions via small-scal",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/194888",
-     "opens": "2026-10-02",
-     "deadline": "2026-12-01",
-     "kind": "Open tender"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-193156",
-     "ref": "1-13671",
-     "title": "M-IND - INDUSTRIALISATION OF MID-SIZE PLATFORMS FOR LEO CONSTELLATIONS (SAR OPTICAL)",
-     "summary": "Multiple studies on \"Industrialisation of mid-size platforms for LEO constellations in Earth Observation\". This activity is part of the \"vertical axis\" of the M-IND (Mid-size satellite INDustrialisation) initiative and it is intended for mid-size satellite integrators in order to support the scaling-up of the production of European mid-size satellite (100-500 kg) for Earth Observation applications with LEO constellations. It complements the \"horizontal axis\" of M-IND, where separate technology a",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/193156",
-     "opens": "2026-11-04",
-     "deadline": "2027-01-20",
-     "kind": "Open tender"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-159116",
-     "ref": "1-12893",
-     "title": "FLIGHT DYNAMICS AND PRECISE NAVIGATION SUPPORT SERVICES",
-     "summary": "The RFP covers the activities to be executed, and the deliverables required by the European Space Agency in relation to Flight Dynamics and Navigation Services.The Flight Dynamics Division (OPS-GF) provides Mission Analysis, Flight Dynamics and Precise Navigation end-to-end solutions to ESA and 3rd party space projects. The provision of these solutions relies on infrastructure and mission specific systems also falling under the Division's responsibility. To provide the above solutions, the Fligh",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/159116",
-     "opens": "2025-08-27",
-     "deadline": "2025-11-05",
-     "kind": "Open tender"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-182227",
-     "ref": "1-13276",
-     "title": "S3-PD-02 OPERATIONS OF THE NEO COORDINATION CENTRE",
-     "summary": "The scope of this contract is to provide a service team to operate the Near Earth Object Coordination Centre (NEOCC), the operational hub of ESA's Planetary Defence Office, which is responsible for monitoring, assessing, and communicating the risks posed by asteroids and comets that pass near Earth.",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/182227",
-     "opens": "2026-04-21",
-     "deadline": "2026-06-16",
-     "kind": "Open tender"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-187349",
-     "ref": "1-13542",
-     "title": "NAVISP-EL1-124-OPTIMISATION OF PVT ENGINES FOR LEO MEASUREMENT DIVERSITY - EXPRO+",
-     "summary": "This activity focuses on designing and optimizing Position, Velocity, and Time (PVT) engines specifically for LEO-based PNT systems. It aims to exploit the unique measurement diversity offered by LEO satellites, such as multipath whitening, Doppler utilization, and rapid LOS/NLOS transitions. Two approaches will be developed and compared: a conventional Kalman filter-based design and an AI/ML-based design to handle unexpected LEO measurement behaviours. The study will include state-of-the-art re",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/187349",
-     "opens": "2026-07-06",
-     "deadline": "2026-09-22",
-     "kind": "Open tender"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-64792",
-     "ref": "1-11926",
-     "title": "COPERNICUS SENTINEL-3 NEXT GENERATION OPTICAL PHASE A/B1",
-     "summary": "Sentinel-3 NGO Phase 0 system studies which were initiated in 2021 allowed to perform high level trade-offs, explore the perimeter of the preliminary set of mission requirements stemming from the EC and the Sentinel-3 NGO Ad Hoc Expert Group (AHEG), and to identify complexity/cost drivers and critical technologies.Following those Phase 0 activities, the subject of the current procurement proposal is the Phase A/B1 of Sentinel-3 NGO, designed to provide enhanced-performance continuity to the exis",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/64792",
-     "opens": "2023-10-04",
-     "deadline": "2023-12-15",
-     "kind": "Open tender"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-200058",
-     "ref": "1-13810",
-     "title": "EO4AMOC - EXPRO+",
-     "summary": "This ITT is part of the Ocean Science Cluster, a network of ESA funded projects aiming at promoting networking and collaborative research in Ocean science, and contributes to the joint EC-ESA Earth System Science Initiative (ESSI), launched in February 2020 by the European Space Agency and the European Commission (EC) Directorate-General for Research and Innovation (DG RTD) to jointly advanceEarth System Science and its response to the global challenges that society is facing in the onset of thi",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/200058",
-     "opens": null,
-     "deadline": null,
-     "kind": "Intended tender",
-     "price": "> 500 KEURO"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-200057",
-     "ref": "1-13806",
-     "title": "GREEK NATIONAL SATELLITE SPACE PROJECT: HELLAS SPACE 2.0 - PILLAR 1.3 SENSING LAYER- RF SENSING SMALL-SATELLITE CLUSTER",
-     "summary": "The objective of the RF/SIGINT small-site cluster is to establish a RF monitoring, detection and geolocation of non-cooperative sources for civil protection and military use cases such as: Dark-vessel detection: Non-cooperative maritime awareness beyond AIS (Coast Guard, Fisheries); Spectrum monitoring: Electromagnetic spectrum surveillance and emitter geolocation (Armed Forces);Defence ISR: RF order-of-battle and signals intelligence over national theatres (Navy, Armed Forces); Border security:",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/200057",
-     "opens": null,
-     "deadline": null,
-     "kind": "Intended tender",
-     "price": "> 500 KEURO"
     },
     {
      "source": "ESA",
@@ -1742,17 +1782,6 @@
     },
     {
      "source": "ESA",
-     "id": "esa-56123",
-     "ref": "4-40002",
-     "title": "GSTP ELEMENT 1: DEVELOP: PREPARATION OF ENABLING SPACE TECHNOLOGIES AND BUILDING BLOCKS - STANDARD CALL FOR PROPOSAL",
-     "summary": "The European Space Agency (\"the Agency\" or \"ESA\") invites you to submit a Proposal under the General Support Technology Programme, Element 1: \"Preparation of enabling space technologies and building blocks''The aim is to prepare and to develop enabling capabilities and the associated building blocks for space related systems and the associated sub-systems. An additional aim is to allow the targeted and coordinated development of the capabilities and building blocks (i.e. among academia and indus",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/56123",
-     "opens": "2023-03-21",
-     "deadline": "2027-12-31",
-     "kind": "Open tender"
-    },
-    {
-     "source": "ESA",
      "id": "esa-182892",
      "ref": "4-40040",
      "title": "STANDARD CALL FOR PROPOSALS FOR THE ESA MARKETPLACE",
@@ -1815,17 +1844,6 @@
      "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/186383",
      "opens": "2026-11-23",
      "deadline": "2027-01-29",
-     "kind": "Open tender"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-180600",
-     "ref": "4-40034",
-     "title": "PROOF OF CONCEPT STUDIES/PILOT PROJECTS IN ACCESS BASS - DOWNSTREAM APPLICATIONS - STANDARD CALL FOR PROPOSALS",
-     "summary": "The ACCESS (Accelerating Commercialisation and Competitiveness of the European Space Sector) programme helps companies develop innovative commercial products and services that strengthen European competitiveness in both space and non-space markets. It fosters a diverse and dynamic space ecosystem, ensuring that the benefits of commercialisation reach all Participating States.Business Applications and Space Solutions (BASS) is the element of ACCESS programme specifically designed to accelerate th",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/180600",
-     "opens": "2025-12-23",
-     "deadline": "2027-01-27",
      "kind": "Open tender"
     },
     {
@@ -1904,49 +1922,14 @@
      "opens": "2026-03-24",
      "deadline": "2028-12-31",
      "kind": "Open tender"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-200060",
-     "ref": "5-50218",
-     "title": "FIXED CALL FOR PROPOSAL NASA-ESA INTERNATIONAL GEWEX PROJECT OFFICE-EUROPEAN NODE",
-     "summary": "The Global Energy and Water EXchanges (GEWEX) programme is one of the core projects of the World Climate Research Programme (WCRP).For more than three decades, GEWEX has coordinated international research aimed at advancing the understanding, observation, modelling and prediction of the Earth's water and energy cycles. Through its network of scientists, projects and working groups, GEWEX promotes the development of research-quality datasets, process understanding, model improvement, predictabili",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/200060",
-     "opens": null,
-     "deadline": null,
-     "kind": "Intended tender",
-     "price": "> 500 KEURO"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-200061",
-     "ref": "5-50217",
-     "title": "FIXED CALL FOR PROPOSALS: HOLOFIRE - FIRE CYCLE IMPACTS ON THE EARTH SYSTEM AND CARBON",
-     "summary": "This activity comprises a call for proposal to increase understanding of the terrestrial carbon cycle and its interaction with the atmosphere, cryosphere and ocean by harnessing multiple Earth Observation (EO) methods and products. The focus is on Fire Cycle impacts on the Earth System and Carbon (HOLOFIRE)HOLOFIRE represents an invitation to the scientific community in ESA Member States tocarry out a holistic assessment of fire impacts on the carbon cycle bringing together the different strands",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/200061",
-     "opens": null,
-     "deadline": null,
-     "kind": "Intended tender",
-     "price": "> 500 KEURO"
-    },
-    {
-     "source": "ESA",
-     "id": "esa-182895",
-     "ref": "5-50178",
-     "title": "SEVENTH FIXED CALL FOR PROPOSALS UNDER THE REQUESTING PARTY ACTIVITY (RPA) IN LATVIA",
-     "summary": "The European Space Agency and the Ministry of Education and Science of Latvia hereby invite you to submit a proposal for the aboveCall for Proposals, which will be soon published in esa-star. While it is made visible to all ESA Member States, Associate Members and European Cooperating States, this CfP will be addressed only to Latvian legal entities registered in ESA-STAR, as prime tendererand foresees the following standard activity types:Type A Research and Preparatory Activities, aimed at the",
-     "url": "https://esastar-publication-ext.sso.esa.int/ESATenderActions/details/182895",
-     "opens": "2026-04-15",
-     "deadline": "2026-05-27",
-     "kind": "Intended tender"
     }
    ]
   },
   "EU": {
    "ok": true,
-   "checked": "2026-12-11T08:15:22.874Z",
-   "updated": "2026-12-11T08:15:22.874Z",
-   "count": 1083,
+   "checked": "2026-12-11T12:23:37.992Z",
+   "updated": "2026-12-11T12:23:37.992Z",
+   "count": 1085,
    "items": [
     {
      "source": "EU",
@@ -5574,18 +5557,6 @@
     },
     {
      "source": "EU",
-     "id": "eu-dd11ae50-3178-49cd-8f37-e403a63939ad-PIN",
-     "ref": "dd11ae50-3178-49cd-8f37-e403a63939ad-PIN",
-     "title": "Services of project management and architecture in the field of information technology",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/dd11ae50-3178-49cd-8f37-e403a63939ad-PIN",
-     "opens": "2026-10-07",
-     "deadline": null,
-     "kind": "EU tender",
-     "status": "open",
-     "programme": "2014 - 2020"
-    },
-    {
-     "source": "EU",
      "id": "eu-HORIZON-CL4-2024-DIGITAL-EMERGING-01-04",
      "ref": "HORIZON-CL4-2024-DIGITAL-EMERGING-01-04",
      "title": "Industrial leadership in AI, Data and Robotics boosting competitiveness and the green transition (AI Data and Robotics Partnership) (IA)[[https://www.europarl.europa.eu/RegData/etudes/STUD/2021/662906/IPOL_STU(2021)662906_EN.pdf]]",
@@ -7542,18 +7513,6 @@
     },
     {
      "source": "EU",
-     "id": "eu-85dc623b-0aef-4a5c-b829-69eba31ad603-CN",
-     "ref": "85dc623b-0aef-4a5c-b829-69eba31ad603-CN",
-     "title": "Servicios de agencia de viajes para la Delegación de la Unión Europea en Colombia",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/85dc623b-0aef-4a5c-b829-69eba31ad603-CN",
-     "opens": "2026-11-06",
-     "deadline": "2027-01-18",
-     "kind": "EU tender",
-     "status": "open",
-     "programme": "2014 - 2020"
-    },
-    {
-     "source": "EU",
      "id": "eu-INNOVFUND-2026-NZT-CTM-CRM",
      "ref": "INNOVFUND-2026-NZT-CTM-CRM",
      "title": "Innovation Fund 2026 Net Zero Technologies - Clean-tech manufacturing and CRM supply security",
@@ -8574,18 +8533,6 @@
     },
     {
      "source": "EU",
-     "id": "eu-EuropeAid/187757/DD/ACT/KH",
-     "ref": "EuropeAid/187757/DD/ACT/KH",
-     "title": "Support to Civil Society Organisations (CSOs) and Support to Human Rights and Democracy (HR&D)",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EuropeAid/187757/DD/ACT/KH",
-     "opens": "2026-10-22",
-     "deadline": "2026-12-11",
-     "kind": "EU call for proposals",
-     "status": "open",
-     "programme": "111111"
-    },
-    {
-     "source": "EU",
      "id": "eu-d00848e6-a4d8-46ae-96bb-62ba12f23167-CN",
      "ref": "d00848e6-a4d8-46ae-96bb-62ba12f23167-CN",
      "title": "Call for Experts – EUSPA-CEI-03-26 - Call for expression of interest to establish a list of external remunerated experts.",
@@ -9402,6 +9349,18 @@
     },
     {
      "source": "EU",
+     "id": "eu-ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+     "ref": "ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+     "title": "Capacity Building in Higher Education: Cross-Regional",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+     "opens": "2026-12-03",
+     "deadline": "2027-02-09",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43353764"
+    },
+    {
+     "source": "EU",
      "id": "eu-ERASMUS-EDU-2027-CBHE-REGION-10",
      "ref": "ERASMUS-EDU-2027-CBHE-REGION-10",
      "title": "Capacity Building in Higher Education: Latin America",
@@ -9414,10 +9373,10 @@
     },
     {
      "source": "EU",
-     "id": "eu-ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
-     "ref": "ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
-     "title": "Capacity Building in Higher Education: Cross-Regional",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+     "id": "eu-ERASMUS-EDU-2027-CBHE-REGION-1",
+     "ref": "ERASMUS-EDU-2027-CBHE-REGION-1",
+     "title": "Capacity Building in Higher Education: Western Balkans",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1",
      "opens": "2026-12-03",
      "deadline": "2027-02-09",
      "kind": "EU call for proposals",
@@ -9462,6 +9421,18 @@
     },
     {
      "source": "EU",
+     "id": "eu-ERASMUS-EDU-2027-CBHE-REGION-8a",
+     "ref": "ERASMUS-EDU-2027-CBHE-REGION-8a",
+     "title": "Capacity Building in Higher Education: Pacific",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-8a",
+     "opens": "2026-12-03",
+     "deadline": "2027-02-09",
+     "kind": "EU call for proposals",
+     "status": "open",
+     "programme": "43353764"
+    },
+    {
+     "source": "EU",
      "id": "eu-ERASMUS-EDU-2027-CBHE-REGION-9",
      "ref": "ERASMUS-EDU-2027-CBHE-REGION-9",
      "title": "Capacity Building in Higher Education: Sub-Saharan Africa",
@@ -9486,10 +9457,10 @@
     },
     {
      "source": "EU",
-     "id": "eu-ERASMUS-EDU-2027-CBHE-REGION-1",
-     "ref": "ERASMUS-EDU-2027-CBHE-REGION-1",
-     "title": "Capacity Building in Higher Education: Western Balkans",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-1",
+     "id": "eu-ERASMUS-EDU-2027-CBHE-REGION-7a",
+     "ref": "ERASMUS-EDU-2027-CBHE-REGION-7a",
+     "title": "Capacity Building in Higher Education: Middle East",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-7a",
      "opens": "2026-12-03",
      "deadline": "2027-02-09",
      "kind": "EU call for proposals",
@@ -9510,36 +9481,24 @@
     },
     {
      "source": "EU",
-     "id": "eu-ERASMUS-EDU-2027-CBHE-REGION-8a",
-     "ref": "ERASMUS-EDU-2027-CBHE-REGION-8a",
-     "title": "Capacity Building in Higher Education: Pacific",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-8a",
-     "opens": "2026-12-03",
-     "deadline": "2027-02-09",
-     "kind": "EU call for proposals",
-     "status": "open",
-     "programme": "43353764"
-    },
-    {
-     "source": "EU",
-     "id": "eu-ERASMUS-EDU-2027-CBHE-REGION-7a",
-     "ref": "ERASMUS-EDU-2027-CBHE-REGION-7a",
-     "title": "Capacity Building in Higher Education: Middle East",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-CBHE-REGION-7a",
-     "opens": "2026-12-03",
-     "deadline": "2027-02-09",
-     "kind": "EU call for proposals",
-     "status": "open",
-     "programme": "43353764"
-    },
-    {
-     "source": "EU",
      "id": "eu-d91ce41e-76ca-4a06-8a3c-7a112b6eff6d-CN",
      "ref": "d91ce41e-76ca-4a06-8a3c-7a112b6eff6d-CN",
      "title": "PKI L2/L3 maintenance services",
      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/d91ce41e-76ca-4a06-8a3c-7a112b6eff6d-CN",
      "opens": "2026-11-04",
      "deadline": "2026-12-16",
+     "kind": "EU tender",
+     "status": "open",
+     "programme": "2014 - 2020"
+    },
+    {
+     "source": "EU",
+     "id": "eu-b58f5221-d7b6-4185-82bf-1d0981b73534-CN",
+     "ref": "b58f5221-d7b6-4185-82bf-1d0981b73534-CN",
+     "title": "Prestación de servicios de biblioteca y de gestión del contenido digital",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/b58f5221-d7b6-4185-82bf-1d0981b73534-CN",
+     "opens": "2026-11-20",
+     "deadline": "2027-01-11",
      "kind": "EU tender",
      "status": "open",
      "programme": "2014 - 2020"
@@ -9618,30 +9577,6 @@
     },
     {
      "source": "EU",
-     "id": "eu-b58f5221-d7b6-4185-82bf-1d0981b73534-CN",
-     "ref": "b58f5221-d7b6-4185-82bf-1d0981b73534-CN",
-     "title": "Prestación de servicios de biblioteca y de gestión del contenido digital",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/b58f5221-d7b6-4185-82bf-1d0981b73534-CN",
-     "opens": "2026-11-20",
-     "deadline": "2027-01-11",
-     "kind": "EU tender",
-     "status": "open",
-     "programme": "2014 - 2020"
-    },
-    {
-     "source": "EU",
-     "id": "eu-8bad9bc2-6a84-4de4-a415-a4840c168680-CN",
-     "ref": "8bad9bc2-6a84-4de4-a415-a4840c168680-CN",
-     "title": "Provision of canteen, catering, cleaning and other related services",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8bad9bc2-6a84-4de4-a415-a4840c168680-CN",
-     "opens": "2026-11-11",
-     "deadline": "2026-12-21",
-     "kind": "EU tender",
-     "status": "open",
-     "programme": "2014 - 2020"
-    },
-    {
-     "source": "EU",
      "id": "eu-ac967896-e1d7-4cab-b323-a05afbb9f4d3-CN",
      "ref": "ac967896-e1d7-4cab-b323-a05afbb9f4d3-CN",
      "title": "Multi-Component Security Monitoring System",
@@ -9660,6 +9595,18 @@
      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/4877a794-e713-4398-bf16-0a959b50e888-CN",
      "opens": "2026-12-10",
      "deadline": "2027-01-21",
+     "kind": "EU tender",
+     "status": "open",
+     "programme": "2014 - 2020"
+    },
+    {
+     "source": "EU",
+     "id": "eu-90840feb-d6c8-4cc8-89e9-0ee7a036b852-CN",
+     "ref": "90840feb-d6c8-4cc8-89e9-0ee7a036b852-CN",
+     "title": "Open procedure for the conclusion of a single framework contract on the supply of IT hardware equipment to the benefit of CFSP Bodies and Persons",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/90840feb-d6c8-4cc8-89e9-0ee7a036b852-CN",
+     "opens": "2026-11-17",
+     "deadline": "2027-01-22",
      "kind": "EU tender",
      "status": "open",
      "programme": "2014 - 2020"
@@ -9702,12 +9649,24 @@
     },
     {
      "source": "EU",
-     "id": "eu-90840feb-d6c8-4cc8-89e9-0ee7a036b852-CN",
-     "ref": "90840feb-d6c8-4cc8-89e9-0ee7a036b852-CN",
-     "title": "Open procedure for the conclusion of a single framework contract on the supply of IT hardware equipment to the benefit of CFSP Bodies and Persons",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/90840feb-d6c8-4cc8-89e9-0ee7a036b852-CN",
-     "opens": "2026-11-17",
-     "deadline": "2027-01-22",
+     "id": "eu-6f28347a-c0dc-401f-8ecf-0518b7e7cb9c-CN",
+     "ref": "6f28347a-c0dc-401f-8ecf-0518b7e7cb9c-CN",
+     "title": "Provision of security services",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6f28347a-c0dc-401f-8ecf-0518b7e7cb9c-CN",
+     "opens": "2026-12-11",
+     "deadline": "2027-02-02",
+     "kind": "EU tender",
+     "status": "open",
+     "programme": "2014 - 2020"
+    },
+    {
+     "source": "EU",
+     "id": "eu-6f28347a-c0dc-401f-8ecf-0518b7e7cb9c-PIN",
+     "ref": "6f28347a-c0dc-401f-8ecf-0518b7e7cb9c-PIN",
+     "title": "Provision of security services",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6f28347a-c0dc-401f-8ecf-0518b7e7cb9c-PIN",
+     "opens": "2026-10-05",
+     "deadline": null,
      "kind": "EU tender",
      "status": "open",
      "programme": "2014 - 2020"
@@ -9738,6 +9697,18 @@
     },
     {
      "source": "EU",
+     "id": "eu-99a11ea7-be3e-4f8a-81fc-9c3f36746b16-CN",
+     "ref": "99a11ea7-be3e-4f8a-81fc-9c3f36746b16-CN",
+     "title": "Fourniture de mobilier pour l'aménagement et l’équipement des espaces de travail et de convivialité de la Commission européenne et autres entités participantes",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/99a11ea7-be3e-4f8a-81fc-9c3f36746b16-CN",
+     "opens": "2026-07-27",
+     "deadline": "2027-03-08",
+     "kind": "EU tender",
+     "status": "open",
+     "programme": "2014 - 2020"
+    },
+    {
+     "source": "EU",
      "id": "eu-f3deb90f-ebfd-4c1b-ac34-0d1bb552a571-CN",
      "ref": "f3deb90f-ebfd-4c1b-ac34-0d1bb552a571-CN",
      "title": "Supply of Equipment for Tunceli Solid WAste Management Project",
@@ -9750,36 +9721,24 @@
     },
     {
      "source": "EU",
-     "id": "eu-6f28347a-c0dc-401f-8ecf-0518b7e7cb9c-CN",
-     "ref": "6f28347a-c0dc-401f-8ecf-0518b7e7cb9c-CN",
-     "title": "Provision of security services",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6f28347a-c0dc-401f-8ecf-0518b7e7cb9c-CN",
-     "opens": "2026-12-11",
-     "deadline": "2027-02-02",
+     "id": "eu-85dc623b-0aef-4a5c-b829-69eba31ad603-CN",
+     "ref": "85dc623b-0aef-4a5c-b829-69eba31ad603-CN",
+     "title": "Servicios de agencia de viajes para la Delegación de la Unión Europea en Colombia",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/85dc623b-0aef-4a5c-b829-69eba31ad603-CN",
+     "opens": "2026-11-06",
+     "deadline": "2027-01-18",
      "kind": "EU tender",
      "status": "open",
      "programme": "2014 - 2020"
     },
     {
      "source": "EU",
-     "id": "eu-6f28347a-c0dc-401f-8ecf-0518b7e7cb9c-PIN",
-     "ref": "6f28347a-c0dc-401f-8ecf-0518b7e7cb9c-PIN",
-     "title": "Provision of security services",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/6f28347a-c0dc-401f-8ecf-0518b7e7cb9c-PIN",
-     "opens": "2026-10-05",
-     "deadline": null,
-     "kind": "EU tender",
-     "status": "open",
-     "programme": "2014 - 2020"
-    },
-    {
-     "source": "EU",
-     "id": "eu-99a11ea7-be3e-4f8a-81fc-9c3f36746b16-CN",
-     "ref": "99a11ea7-be3e-4f8a-81fc-9c3f36746b16-CN",
-     "title": "Fourniture de mobilier pour l'aménagement et l’équipement des espaces de travail et de convivialité de la Commission européenne et autres entités participantes",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/99a11ea7-be3e-4f8a-81fc-9c3f36746b16-CN",
-     "opens": "2026-07-27",
-     "deadline": "2027-03-08",
+     "id": "eu-8bad9bc2-6a84-4de4-a415-a4840c168680-CN",
+     "ref": "8bad9bc2-6a84-4de4-a415-a4840c168680-CN",
+     "title": "Provision of canteen, catering, cleaning and other related services",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/8bad9bc2-6a84-4de4-a415-a4840c168680-CN",
+     "opens": "2026-11-11",
+     "deadline": "2026-12-21",
      "kind": "EU tender",
      "status": "open",
      "programme": "2014 - 2020"
@@ -14922,18 +14881,6 @@
     },
     {
      "source": "EU",
-     "id": "eu-HORIZON-MSCA-2027-SE-01-01",
-     "ref": "HORIZON-MSCA-2027-SE-01-01",
-     "title": "MSCA Staff Exchanges 2027",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MSCA-2027-SE-01-01",
-     "opens": "2026-12-15",
-     "deadline": "2027-04-13",
-     "kind": "EU call for proposals",
-     "status": "forthcoming",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
      "id": "eu-HORIZON-CL5-2027-07-D3-11",
      "ref": "HORIZON-CL5-2027-07-D3-11",
      "title": "Demonstration of hydropower technologies for efficient and forward-looking refurbishment of existing hydropower plants",
@@ -14943,13 +14890,73 @@
      "kind": "EU call for proposals",
      "status": "forthcoming",
      "programme": "43108390"
+    },
+    {
+     "source": "EU",
+     "id": "eu-HORIZON-HLTH-2027-03-TOOL-04",
+     "ref": "HORIZON-HLTH-2027-03-TOOL-04",
+     "title": "Virtual Human Twins (VHTs) for integrated clinical decision support in prevention and diagnosis",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-03-TOOL-04",
+     "opens": "2027-06-03",
+     "deadline": "2027-09-16",
+     "kind": "EU call for proposals",
+     "status": "forthcoming",
+     "programme": "43108390"
+    },
+    {
+     "source": "EU",
+     "id": "eu-HORIZON-EIE-2027-01-CONNECT-01-CANCELLED",
+     "ref": "HORIZON-EIE-2027-01-CONNECT-01-CANCELLED",
+     "title": "Startup Europe - CANCELLED",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIE-2027-01-CONNECT-01-CANCELLED",
+     "opens": "2027-06-01",
+     "deadline": "2027-09-15",
+     "kind": "EU call for proposals",
+     "status": "forthcoming",
+     "programme": "43108390"
+    },
+    {
+     "source": "EU",
+     "id": "eu-HORIZON-EIE-2027-01-CONNECT-03",
+     "ref": "HORIZON-EIE-2027-01-CONNECT-03",
+     "title": "Enhancing the involvement of philanthropic organisations in innovation ecosystems",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIE-2027-01-CONNECT-03",
+     "opens": "2027-06-01",
+     "deadline": "2027-09-15",
+     "kind": "EU call for proposals",
+     "status": "forthcoming",
+     "programme": "43108390"
+    },
+    {
+     "source": "EU",
+     "id": "eu-HORIZON-CL5-2027-07-D3-32",
+     "ref": "HORIZON-CL5-2027-07-D3-32",
+     "title": "Delivery of industrial CCUS clusters – Societal Readiness pilot",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-07-D3-32",
+     "opens": "2027-08-04",
+     "deadline": "2027-12-01",
+     "kind": "EU call for proposals",
+     "status": "forthcoming",
+     "programme": "43108390"
+    },
+    {
+     "source": "EU",
+     "id": "eu-HORIZON-CL5-2027-05-D3-31",
+     "ref": "HORIZON-CL5-2027-05-D3-31",
+     "title": "Support to the implementation of an EU policy framework for CO2 transport and storage infrastructure",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-05-D3-31",
+     "opens": "2027-05-05",
+     "deadline": "2027-09-15",
+     "kind": "EU call for proposals",
+     "status": "forthcoming",
+     "programme": "43108390"
     }
    ]
   },
   "RI": {
    "ok": true,
-   "checked": "2026-12-11T08:15:22.874Z",
-   "updated": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
+   "updated": "2026-12-11T12:23:37.992Z",
    "count": 41,
    "items": [
     {
@@ -15053,23 +15060,23 @@
     },
     {
      "source": "RI",
+     "id": "ri-education-futures-challenge",
+     "title": "Education Futures Challenge",
+     "url": "https://www.researchireland.ie/funding/education-futures-challenge/",
+     "status": "forthcoming",
+     "deadline": "2027-04-08",
+     "deadlineText": "8th April 2027, 13:00 (Iocal Irish time)",
+     "summary": "Research Ireland Funding Programme",
+     "kind": "Research Ireland programme"
+    },
+    {
+     "source": "RI",
      "id": "ri-eu-partnership-brain-health",
      "title": "European Partnership for Brain Health – Joint Transnational Calls 2027",
      "url": "https://www.researchireland.ie/funding/eu-partnership-brain-health/",
      "status": "forthcoming",
      "deadline": "2027-03-09",
      "deadlineText": "9th March 2027",
-     "summary": "Research Ireland Funding Programme",
-     "kind": "Research Ireland programme"
-    },
-    {
-     "source": "RI",
-     "id": "ri-education-futures-challenge",
-     "title": "Education Futures Challenge",
-     "url": "https://www.researchireland.ie/funding/education-futures-challenge/",
-     "status": "forthcoming",
-     "deadline": null,
-     "deadlineText": null,
      "summary": "Research Ireland Funding Programme",
      "kind": "Research Ireland programme"
     },
@@ -15407,10 +15414,80 @@
   },
   "eTenders": {
    "ok": true,
-   "checked": "2026-12-11T08:15:22.874Z",
-   "updated": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
+   "updated": "2026-12-11T12:23:37.992Z",
    "count": 300,
    "items": [
+    {
+     "source": "eTenders",
+     "id": "et-9670019",
+     "title": "Baile Mhuire Clg wish to purchase an 8-seater Wheelchair Accessible PHEV People Carrier ( CLAR 2026 - Measure 2 ) to transport people with disabilities and mobility issuers to our services.",
+     "buyer": "Baile Mhuire CLG",
+     "url": "https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9670019",
+     "published": "2026-12-11",
+     "deadline": "2027-01-11",
+     "status": "open",
+     "price": "€74,450 (estimated)",
+     "kind": "Irish public tender"
+    },
+    {
+     "source": "eTenders",
+     "id": "et-9682542",
+     "title": "Bathroom refurbishment",
+     "buyer": "The Royal Hospital Donnybrook",
+     "url": "https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9682542",
+     "published": "2026-12-11",
+     "deadline": "2027-01-30",
+     "status": "open",
+     "kind": "Irish public tender"
+    },
+    {
+     "source": "eTenders",
+     "id": "et-9675424",
+     "title": "The Department of Housing, Local Government and Heritage – NPWS, are inviting proposals for the completion of Research into the Economic Implications of Ireland's Nature Restoration Plan",
+     "buyer": "Department of Housing Local Government and Heritage",
+     "url": "https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9675424",
+     "published": "2026-12-11",
+     "deadline": "2027-01-06",
+     "status": "open",
+     "kind": "Irish public tender"
+    },
+    {
+     "source": "eTenders",
+     "id": "et-9672785",
+     "title": "Supply and Installation of Food Production Equipment for the Gomeal Project, Galway",
+     "buyer": "justcurryon ltd",
+     "url": "https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9672785",
+     "published": "2026-12-11",
+     "deadline": "2027-01-11",
+     "status": "open",
+     "price": "€80,000 (estimated)",
+     "kind": "Irish public tender"
+    },
+    {
+     "source": "eTenders",
+     "id": "et-9680259",
+     "title": "Supply and installation of handrails",
+     "buyer": "The Royal Hospital Donnybrook",
+     "url": "https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9680259",
+     "published": "2026-12-11",
+     "deadline": "2027-01-12",
+     "status": "accelerated open",
+     "price": "€79,000 (estimated)",
+     "kind": "Irish public tender"
+    },
+    {
+     "source": "eTenders",
+     "id": "et-9680043",
+     "title": "Bantry Minor Works 2026 - Individual Property Protection-Flood Barriers - Phase 3",
+     "buyer": "Cork County Council",
+     "url": "https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9680043",
+     "published": "2026-12-11",
+     "deadline": "2027-01-15",
+     "status": "open",
+     "price": "€49,999 (estimated)",
+     "kind": "Irish public tender"
+    },
     {
      "source": "eTenders",
      "id": "et-9661336",
@@ -15593,7 +15670,7 @@
     {
      "source": "eTenders",
      "id": "et-9676331",
-     "title": "TEN2600190 - CFT for ALDT for Cavan River Mill Quarter Masterplan and Feasibility Study Project, Cavan Town, for Cavan County Council",
+     "title": "TEN2600190 - CFT for Architect Urban Designer lead Design Team for Cavan River Mill Quarter Masterplan and Feasibility Study Project, Cavan Town, for Cavan County Council",
      "buyer": "Cavan County Council",
      "url": "https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9676331",
      "published": "2026-12-10",
@@ -18800,7 +18877,7 @@
      "buyer": "Laois County Council",
      "url": "https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9551886",
      "published": "2026-11-25",
-     "deadline": "2026-12-21",
+     "deadline": "2026-12-22",
      "status": "open",
      "price": "€1,000,000 (estimated)",
      "kind": "Irish public tender"
@@ -18887,88 +18964,19 @@
      "status": "open",
      "price": "€150,000 (estimated)",
      "kind": "Irish public tender"
-    },
-    {
-     "source": "eTenders",
-     "id": "et-9561544",
-     "title": "St. Dominic’s Park Civil Works Package",
-     "buyer": "Louth County Council_381",
-     "url": "https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9561544",
-     "published": "2026-11-24",
-     "deadline": "2026-12-15",
-     "status": "restricted",
-     "kind": "Irish public tender"
-    },
-    {
-     "source": "eTenders",
-     "id": "et-9564464",
-     "title": "Culvert repair and ancillary works (Phase 2), Peoples Gardens, Phoenix Park, Dublin 8.",
-     "buyer": "Office of Public Works (OPW)",
-     "url": "https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9564464",
-     "published": "2026-11-24",
-     "deadline": "2026-12-21",
-     "status": "open",
-     "price": "€1 (estimated)",
-     "kind": "Irish public tender"
-    },
-    {
-     "source": "eTenders",
-     "id": "et-9562737",
-     "title": "The Construction of a new two storey Community Building wih all associated site works at Ballygawley Community Park",
-     "buyer": "BALLYGAWLEY COMMUNITY PARK",
-     "url": "https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9562737",
-     "published": "2026-11-24",
-     "deadline": "2027-01-08",
-     "status": "open",
-     "kind": "Irish public tender"
-    },
-    {
-     "source": "eTenders",
-     "id": "et-9563364",
-     "title": "Building Stronger Recruitment Relationships and Business Development Skills",
-     "buyer": "National Recruitment Federation/Employment and Recruitment Federation",
-     "url": "https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9563364",
-     "published": "2026-11-24",
-     "deadline": "2027-01-08",
-     "status": "open",
-     "price": "€40,000 (estimated)",
-     "kind": "Irish public tender"
-    },
-    {
-     "source": "eTenders",
-     "id": "et-9554383",
-     "title": "Project C1216 – Architect Consultancy and PSDP Services with bought in services - Green Devolved Project at Templemore College",
-     "buyer": "Tipperary Education and Training Board_1284",
-     "url": "https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9554383",
-     "published": "2026-11-24",
-     "deadline": "2026-12-15",
-     "status": "open",
-     "kind": "Irish public tender"
-    },
-    {
-     "source": "eTenders",
-     "id": "et-9523737",
-     "title": "Coaching, Goal setting and resetting and Mental Resilience",
-     "buyer": "National Recruitment Federation/Employment and Recruitment Federation",
-     "url": "https://www.etenders.gov.ie/epps/cft/prepareViewCfTWS.do?resourceId=9523737",
-     "published": "2026-11-24",
-     "deadline": "2026-12-21",
-     "status": "open",
-     "price": "€35,000 (estimated)",
-     "kind": "Irish public tender"
     }
    ]
   }
  },
  "watch": {
   "cf-feas": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 405,
-   "fails": 64
+   "fails": 65
   },
   "cf-poc": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "aa4ac17b9361",
@@ -18979,10 +18987,10 @@
    "fails": 0
   },
   "cf-award": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "a1d2245fc3f0",
+   "hash": "cbab64ed3add",
    "changed": "2026-12-11",
    "since": "2026-11-24",
    "words": null,
@@ -18990,7 +18998,7 @@
    "fails": 0
   },
   "ipp": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "b3a10c0b0a81",
@@ -19001,7 +19009,7 @@
    "fails": 0
   },
   "voucher": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "de6304c222f8",
@@ -19012,7 +19020,7 @@
    "fails": 0
   },
   "explore": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "bc4456f386fc",
@@ -19023,7 +19031,7 @@
    "fails": 0
   },
   "agile": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "da3ee3af37b7",
@@ -19034,7 +19042,7 @@
    "fails": 0
   },
   "rdi": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "0123fbf3b4e5",
@@ -19045,7 +19053,7 @@
    "fails": 0
   },
   "dtif": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "dc087667ed51",
@@ -19059,7 +19067,7 @@
    "fails": 0
   },
   "pssf": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "91f1ff2bd042",
@@ -19070,7 +19078,7 @@
    "fails": 0
   },
   "hpsu": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "63790fd90faa",
@@ -19081,18 +19089,18 @@
    "fails": 0
   },
   "gateways": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "e6a28d981f06",
-   "changed": null,
+   "hash": "09a5a7f4ed68",
+   "changed": "2026-12-11",
    "since": "2026-11-24",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "techcentres": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "cd4698f87000",
@@ -19103,24 +19111,24 @@
    "fails": 0
   },
   "eurostars": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 403,
-   "fails": 64
+   "fails": 65
   },
   "ri-invest": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "4e768816f6e2",
-   "changed": null,
+   "hash": "205ac28ccd24",
+   "changed": "2026-12-11",
    "since": "2026-11-24",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "ri-pathway": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "4e768816f6e2",
@@ -19131,10 +19139,10 @@
    "fails": 0
   },
   "ri-ent-fellow": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "ec7c8388fd5a",
+   "hash": "4e24da6619c6",
    "changed": "2026-12-11",
    "since": "2026-11-24",
    "words": "open",
@@ -19142,7 +19150,7 @@
    "fails": 0
   },
   "ri-eps-pg": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "d18b6fb4af08",
@@ -19158,7 +19166,7 @@
    "fails": 0
   },
   "ri-societal": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "4e768816f6e2",
@@ -19169,7 +19177,7 @@
    "fails": 0
   },
   "ri-inspire": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "4e768816f6e2",
@@ -19180,7 +19188,7 @@
    "fails": 0
   },
   "ri-spinout": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "4e768816f6e2",
@@ -19191,7 +19199,7 @@
    "fails": 0
   },
   "ri-centres": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "8509750d7589",
@@ -19202,7 +19210,7 @@
    "fails": 0
   },
   "ri-usi": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "4e768816f6e2",
@@ -19213,18 +19221,18 @@
    "fails": 0
   },
   "ri-spp": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "990a7c82f908",
-   "changed": null,
+   "hash": "d405035c7368",
+   "changed": "2026-12-11",
    "since": "2026-11-24",
-   "words": "open",
+   "words": null,
    "dates": [],
    "fails": 0
   },
   "epsrc-ri": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "6ae838e900f0",
@@ -19235,7 +19243,7 @@
    "fails": 0
   },
   "ri-def": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "8cae91455b87",
@@ -19246,13 +19254,13 @@
    "fails": 0
   },
   "arc-ict": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 404,
-   "fails": 56
+   "fails": 57
   },
   "arc-health": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "831911c3f0f4",
@@ -19263,7 +19271,7 @@
    "fails": 0
   },
   "arc-ther": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "67eac1b55831",
@@ -19274,7 +19282,7 @@
    "fails": 0
   },
   "ceadar": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "c430184a1f7d",
@@ -19285,7 +19293,7 @@
    "fails": 0
   },
   "eurohpc": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "f92d54bba727",
@@ -19298,13 +19306,13 @@
    "fails": 0
   },
   "seai-rdd": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 403,
-   "fails": 64
+   "fails": 65
   },
   "seai-energise": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "b791010b888c",
@@ -19315,7 +19323,7 @@
    "fails": 0
   },
   "cetp": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "e74cb506fa03",
@@ -19326,7 +19334,7 @@
    "fails": 0
   },
   "gstp": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "ddd3715957a7",
@@ -19337,7 +19345,7 @@
    "fails": 0
   },
   "tde": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "5f2e3712fb13",
@@ -19348,7 +19356,7 @@
    "fails": 0
   },
   "philab": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "8af4fb23fe9c",
@@ -19359,13 +19367,13 @@
    "fails": 0
   },
   "spark": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 403,
-   "fails": 64
+   "fails": 65
   },
   "esa-bic": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "7780cf1b4db4",
@@ -19376,7 +19384,7 @@
    "fails": 0
   },
   "artes": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "ecfc7195ac90",
@@ -19387,10 +19395,10 @@
    "fails": 0
   },
   "incubed": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "8db1b2321fef",
+   "hash": "cef541a21ce6",
    "changed": "2026-12-11",
    "since": "2026-11-24",
    "words": "open",
@@ -19398,7 +19406,7 @@
    "fails": 0
   },
   "edf-sme": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "7bb717f98e18",
@@ -19411,7 +19419,7 @@
    "fails": 0
   },
   "edip": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "8a2b9175adf5",
@@ -19422,7 +19430,7 @@
    "fails": 0
   },
   "edf": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "d331d72924e3",
@@ -19433,7 +19441,7 @@
    "fails": 0
   },
   "def-eq": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "414448fa6516",
@@ -19444,7 +19452,7 @@
    "fails": 0
   },
   "eic-step-def": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "ced98287139a",
@@ -19457,7 +19465,7 @@
    "fails": 0
   },
   "ei-dsr": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "52f9ff90722c",
@@ -19468,7 +19476,7 @@
    "fails": 0
   },
   "eic-path": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "54458da9f051",
@@ -19483,25 +19491,25 @@
    "fails": 0
   },
   "eic-trans": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 429,
-   "fails": 64
+   "fails": 65
   },
   "eic-acc": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 403,
-   "fails": 64
+   "fails": 65
   },
   "cl4": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 403,
-   "fails": 64
+   "fails": 65
   },
   "mera": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "ab3309af9641",
@@ -19512,19 +19520,19 @@
    "fails": 0
   },
   "msca-dn": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 404,
-   "fails": 64
+   "fails": 65
   },
   "msca-pf": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 404,
-   "fails": 64
+   "fails": 65
   },
   "msca-se": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "61f8b666c5b3",
@@ -19535,7 +19543,7 @@
    "fails": 0
   },
   "leo-feas": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "e04b40993e36",
@@ -19546,7 +19554,7 @@
    "fails": 0
   },
   "leo-prime": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "6b3fb61f0701",
@@ -19557,7 +19565,7 @@
    "fails": 0
   },
   "leo-exp": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "0bdbc1b2c5ed",
@@ -19568,7 +19576,7 @@
    "fails": 0
   },
   "rdtc": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "a6ee19f1a28d",
@@ -19579,7 +19587,7 @@
    "fails": 0
   },
   "kdb": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "dbdd833b6196",
@@ -19590,7 +19598,7 @@
    "fails": 0
   },
   "embark": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "c552edb0c7a2",
@@ -19601,7 +19609,7 @@
    "fails": 0
   },
   "seedcorn": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "8ef680649b62",
@@ -19612,10 +19620,10 @@
    "fails": 0
   },
   "fusion": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "328438746164",
+   "hash": "703e7df0bb9a",
    "changed": "2026-12-11",
    "since": "2026-11-24",
    "words": null,
@@ -19623,18 +19631,18 @@
    "fails": 0
   },
   "cost": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "40bac9d4ac7f",
-   "changed": "2026-12-10",
+   "hash": "4dab597e8f51",
+   "changed": "2026-12-11",
    "since": "2026-11-24",
    "words": "closed",
    "dates": [],
    "fails": 0
   },
   "eureka-net": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "dfbd4d9e8db4",
@@ -19645,13 +19653,13 @@
    "fails": 0
   },
   "eureka-smart": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 403,
-   "fails": 64
+   "fails": 65
   },
   "cl5-aero": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "9305e67453d4",
@@ -19662,7 +19670,7 @@
    "fails": 0
   },
   "cl4-space": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "4655315e6764",
@@ -19673,7 +19681,7 @@
    "fails": 0
   },
   "cleanh2": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "337d69995306",
@@ -19686,7 +19694,7 @@
    "fails": 0
   },
   "eit-rm": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "c9a65653c000",
@@ -19697,7 +19705,7 @@
    "fails": 0
   },
   "ramp": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "50b7ca1d3059",
@@ -19710,7 +19718,7 @@
    "fails": 0
   },
   "i3": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "1bcc06c2eed4",
@@ -19721,7 +19729,7 @@
    "fails": 0
   },
   "interreg-nwe": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "c0792807bf7e",
@@ -19732,7 +19740,7 @@
    "fails": 0
   },
   "interreg-aa": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "a2da326e0656",
@@ -19743,7 +19751,7 @@
    "fails": 0
   },
   "eudis-spinin": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "7911647f0fa2",
@@ -19754,19 +19762,19 @@
    "fails": 0
   },
   "hrb": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 403,
-   "fails": 5
+   "fails": 6
   },
   "cl1-health": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 403,
-   "fails": 49
+   "fails": 50
   },
   "ihi": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "18d66e59a8dd",
@@ -19777,7 +19785,7 @@
    "fails": 0
   },
   "eit-health": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "28e2626386c8",
@@ -19788,7 +19796,7 @@
    "fails": 0
   },
   "bioinnovate": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "0687feafe431",
@@ -19799,7 +19807,7 @@
    "fails": 0
   },
   "marine-inst": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "cd5a9d6e0a84",
@@ -19812,7 +19820,7 @@
    "fails": 0
   },
   "t:t-13630": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "6264e3337a7a",
@@ -19823,7 +19831,7 @@
    "fails": 0
   },
   "t:t-13660": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "555561a44d8b",
@@ -19834,7 +19842,7 @@
    "fails": 0
   },
   "t:t-13621": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "42d06c732f2a",
@@ -19845,7 +19853,7 @@
    "fails": 0
   },
   "t:t-13717": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "f2d53bdff7a0",
@@ -19856,7 +19864,7 @@
    "fails": 0
   },
   "t:t-13689": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "380fcbb122de",
@@ -19867,7 +19875,7 @@
    "fails": 0
   },
   "t:t-13761": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "0eea5d19c34f",
@@ -19878,40 +19886,40 @@
    "fails": 0
   },
   "t:t-gstp-cfp": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "13391180383c",
-   "changed": "2026-12-10",
+   "hash": "7c86e4a231a2",
+   "changed": "2026-12-11",
    "since": "2026-12-03",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "t:t-gstp-derisk": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "13391180383c",
-   "changed": "2026-12-10",
+   "hash": "7c86e4a231a2",
+   "changed": "2026-12-11",
    "since": "2026-12-03",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "t:t-bass-poc": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "f7f5a555669a",
-   "changed": "2026-12-08",
+   "hash": "c0ea5ace5a67",
+   "changed": "2026-12-11",
    "since": "2026-12-01",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "t:t-osip-disc": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "e3879844606e",
@@ -19922,7 +19930,7 @@
    "fails": 0
   },
   "t:t-osip-safety": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "8619f78e1946",
@@ -19933,7 +19941,7 @@
    "fails": 0
   },
   "t:t-eum-destine": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "15819475cf56",
@@ -19944,7 +19952,7 @@
    "fails": 0
   },
   "t:t-eum-lidar": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "5f1025f43353",
@@ -19955,13 +19963,13 @@
    "fails": 0
   },
   "t:t-sbir": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 403,
-   "fails": 64
+   "fails": 65
   },
   "t:t-ri-cyber": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "98a50a787d05",
@@ -19974,7 +19982,7 @@
    "fails": 0
   },
   "t:t-cleanav": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "c710d16203b7",
@@ -19985,7 +19993,7 @@
    "fails": 0
   },
   "t:t-eudis-hubs": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "c0ec4d232797",
@@ -19996,7 +20004,7 @@
    "fails": 0
   },
   "t:t-cern": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "8790c4ef1ad7",
@@ -20007,7 +20015,7 @@
    "fails": 0
   },
   "t:t-f4e": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "1e3e7317d47f",
@@ -20018,18 +20026,18 @@
    "fails": 0
   },
   "t:t-euspa": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "908e545c1030",
-   "changed": "2026-12-09",
+   "hash": "806159e66824",
+   "changed": "2026-12-11",
    "since": "2026-11-25",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "t:t-etenders": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "80bd4cbabdbb",
@@ -20040,7 +20048,7 @@
    "fails": 0
   },
   "t:t-eso": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "8d18e2251475",
@@ -20051,13 +20059,13 @@
    "fails": 0
   },
   "t:t-eda": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 403,
-   "fails": 64
+   "fails": 65
   },
   "t:t-tii": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "d2e23f4121a1",
@@ -20068,7 +20076,7 @@
    "fails": 0
   },
   "t:t-eirgrid": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "a939951462a2",
@@ -20079,7 +20087,7 @@
    "fails": 0
   },
   "t:t-gni": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "7f3382f95421",
@@ -20090,7 +20098,7 @@
    "fails": 0
   },
   "t:t-uisce": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "9378ce12ebfe",
@@ -20101,18 +20109,18 @@
    "fails": 0
   },
   "t:t-esb": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "bfc24ce2c8ad",
-   "changed": "2026-12-10",
+   "hash": "d55399db55f4",
+   "changed": "2026-12-11",
    "since": "2026-11-25",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "t:t-erju": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "757d657c2bef",
@@ -20125,7 +20133,7 @@
    "fails": 0
   },
   "t:t-epa": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "e9a04e4dec5b",
@@ -20138,7 +20146,7 @@
    "fails": 0
   },
   "p:amber": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "cb5f62f5b5cf",
@@ -20149,7 +20157,7 @@
    "fails": 0
   },
   "p:iform": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "92587183eef6",
@@ -20160,18 +20168,18 @@
    "fails": 0
   },
   "p:rinn-md": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "998732bf898e",
-   "changed": "2026-12-09",
+   "hash": "abf146c72d23",
+   "changed": "2026-12-11",
    "since": "2026-11-25",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "p:rinn-en": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "9c95c88fdf42",
@@ -20182,7 +20190,7 @@
    "fails": 0
   },
   "p:icomp": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "7585b714a03d",
@@ -20193,7 +20201,7 @@
    "fails": 0
   },
   "p:imr": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "9765f92dac5f",
@@ -20204,7 +20212,7 @@
    "fails": 0
   },
   "p:seam": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "40076f59c732",
@@ -20215,7 +20223,7 @@
    "fails": 0
   },
   "p:apt": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "7428e0bf9646",
@@ -20226,7 +20234,7 @@
    "fails": 0
   },
   "p:met": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "a35e71c7e2d7",
@@ -20237,7 +20245,7 @@
    "fails": 0
   },
   "p:tyndall": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "67b706d41aac",
@@ -20248,7 +20256,7 @@
    "fails": 0
   },
   "p:ceadar": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "65c17a6570bc",
@@ -20259,7 +20267,7 @@
    "fails": 0
   },
   "p:eirecomp": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "a6c5b787b979",
@@ -20270,7 +20278,7 @@
    "fails": 0
   },
   "p:enbio": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "f1807027bc40",
@@ -20281,13 +20289,13 @@
    "fails": 0
   },
   "p:henkel": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "error": "fetch failed",
-   "fails": 64
+   "fails": 65
   },
   "p:ppi": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "7388191fa7e1",
@@ -20298,19 +20306,19 @@
    "fails": 0
   },
   "p:realtra": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 404,
-   "fails": 64
+   "fails": 65
   },
   "p:ubotica": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 403,
-   "fails": 62
+   "fails": 63
   },
   "p:mbryonics": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "3da51046589e",
@@ -20321,18 +20329,18 @@
    "fails": 0
   },
   "p:esb": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "6dc8e634c023",
-   "changed": "2026-12-04",
+   "hash": "c1de3149153f",
+   "changed": "2026-12-11",
    "since": "2026-11-25",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "p:gdg": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "c44a540bd1a1",
@@ -20343,7 +20351,7 @@
    "fails": 0
   },
   "p:bsci": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "bca423923fcc",
@@ -20354,7 +20362,7 @@
    "fails": 0
   },
   "p:medtronic": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "f68f6c84a414",
@@ -20365,7 +20373,7 @@
    "fails": 0
   },
   "p:qub-acrg": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "bb05223f3efd",
@@ -20376,13 +20384,13 @@
    "fails": 0
   },
   "p:ulster-ecrc": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 403,
-   "fails": 64
+   "fails": 65
   },
   "p:ncc": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "490c356059ec",
@@ -20393,7 +20401,7 @@
    "fails": 0
   },
   "p:bristol-bci": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "3384122bb456",
@@ -20404,7 +20412,7 @@
    "fails": 0
   },
   "p:imperial-cc": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "514a6de9803f",
@@ -20415,7 +20423,7 @@
    "fails": 0
   },
   "p:twi": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "8f809cad105b",
@@ -20426,7 +20434,7 @@
    "fails": 0
   },
   "p:ore": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "e2454e8e3935",
@@ -20437,18 +20445,18 @@
    "fails": 0
   },
   "p:amrc": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "751805d8fb14",
-   "changed": "2026-12-10",
+   "hash": "71f6078f2c87",
+   "changed": "2026-12-11",
    "since": "2026-11-25",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "p:royce": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "b21958736d62",
@@ -20459,7 +20467,7 @@
    "fails": 0
   },
   "p:surrey-ssc": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "803c33de16ba",
@@ -20470,7 +20478,7 @@
    "fails": 0
   },
   "p:ifam": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "3aaeaa669831",
@@ -20481,18 +20489,18 @@
    "fails": 0
   },
   "p:iwes": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "1219671de969",
-   "changed": "2026-12-10",
+   "hash": "bb83449889a5",
+   "changed": "2026-12-11",
    "since": "2026-11-25",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "p:ivw": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "ae47a583c024",
@@ -20503,7 +20511,7 @@
    "fails": 0
   },
   "p:dlr": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "9598cb0aaec4",
@@ -20514,18 +20522,18 @@
    "fails": 0
   },
   "p:tudelft": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "6ded2faf5cd4",
-   "changed": "2026-12-10",
+   "hash": "c82d03d265fb",
+   "changed": "2026-12-11",
    "since": "2026-11-25",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "p:tno": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "e7e1774c92f4",
@@ -20536,7 +20544,7 @@
    "fails": 0
   },
   "p:kuleuven": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "71e4c59acc1a",
@@ -20547,10 +20555,10 @@
    "fails": 0
   },
   "p:imdea": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "dffd4904655f",
+   "hash": "301bf3490c17",
    "changed": "2026-12-11",
    "since": "2026-11-25",
    "words": null,
@@ -20558,7 +20566,7 @@
    "fails": 0
   },
   "p:cidetec": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "fc7a66b21aa4",
@@ -20569,7 +20577,7 @@
    "fails": 0
   },
   "p:tecnalia": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "48679f0e713b",
@@ -20580,7 +20588,7 @@
    "fails": 0
   },
   "p:aimplas": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "f78e228eb715",
@@ -20591,18 +20599,18 @@
    "fails": 0
   },
   "p:csem": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "0319d7462ea7",
-   "changed": "2026-12-09",
+   "hash": "d8b4c3f2bdf2",
+   "changed": "2026-12-11",
    "since": "2026-11-25",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "p:dtu-wind": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "0a78366eb5ad",
@@ -20613,7 +20621,7 @@
    "fails": 0
   },
   "p:rise": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "568a030ee877",
@@ -20624,7 +20632,7 @@
    "fails": 0
   },
   "p:sintef": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "5d550b7badf5",
@@ -20635,7 +20643,7 @@
    "fails": 0
   },
   "p:twente": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "85022d5f137e",
@@ -20646,13 +20654,13 @@
    "fails": 0
   },
   "p:ise": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "error": "fetch failed",
-   "fails": 3
+   "fails": 4
   },
   "p:airbus-ds": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
    "hash": "231c13ca1cef",
@@ -20663,21 +20671,21 @@
    "fails": 0
   },
   "p:tas": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": true,
    "http": 200,
-   "hash": "8d7c10a0b5f9",
-   "changed": "2026-12-09",
+   "hash": "2b527385e13d",
+   "changed": "2026-12-11",
    "since": "2026-11-25",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "p:ohb": {
-   "checked": "2026-12-11T08:15:22.874Z",
+   "checked": "2026-12-11T12:23:37.992Z",
    "ok": false,
    "http": 404,
-   "fails": 64
+   "fails": 65
   }
  }
 }
