@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-11T19:48:17.362Z",
+ "generated": "2026-12-12T02:00:47.718Z",
  "sources": {
   "ESA": {
-   "ok": true,
-   "checked": "2026-12-11T19:48:17.362Z",
+   "ok": false,
+   "checked": "2026-12-12T02:00:47.718Z",
    "updated": "2026-12-11T19:48:17.362Z",
    "count": 171,
    "items": [
@@ -1902,13 +1902,14 @@
      "deadline": "2027-12-31",
      "kind": "Open tender"
     }
-   ]
+   ],
+   "error": "page.goto: Timeout 90000ms exceeded.\nCall log:\n  - navigating to \"https://esastar-publication-ext.sso.esa.int/ESATenderActions/filter/open\", waiting until \"networkidle\"\n"
   },
   "EU": {
    "ok": true,
-   "checked": "2026-12-11T19:48:17.362Z",
-   "updated": "2026-12-11T19:48:17.362Z",
-   "count": 1088,
+   "checked": "2026-12-12T02:00:47.718Z",
+   "updated": "2026-12-12T02:00:47.718Z",
+   "count": 1087,
    "items": [
     {
      "source": "EU",
@@ -4372,30 +4373,6 @@
     },
     {
      "source": "EU",
-     "id": "eu-HORIZON-MISS-2024-OCEAN-02-01",
-     "ref": "HORIZON-MISS-2024-OCEAN-02-01",
-     "title": "Community-led actions to restore our ocean, seas and waters",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-MISS-2024-OCEAN-02-01",
-     "opens": "2026-10-09",
-     "deadline": "2026-12-11",
-     "kind": "EU call for proposals",
-     "status": "open",
-     "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY",
-     "ref": "DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY",
-     "title": "Specialised Education Programmes in Key Capacity Areas",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY",
-     "opens": "2026-10-10",
-     "deadline": "2026-12-11",
-     "kind": "EU call for proposals",
-     "status": "open",
-     "programme": "43152860"
-    },
-    {
-     "source": "EU",
      "id": "eu-DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY",
      "ref": "DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY",
      "title": "Specialised Education Programmes in Key Capacity Areas",
@@ -4429,18 +4406,6 @@
      "kind": "EU call for proposals",
      "status": "open",
      "programme": "43108390"
-    },
-    {
-     "source": "EU",
-     "id": "eu-DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY",
-     "ref": "DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY",
-     "title": "Specialised Education Programmes in Key Capacity Areas",
-     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-2024-ADVANCED-DIGITAL-07-KEYCAPACITY",
-     "opens": "2026-10-15",
-     "deadline": "2026-12-11",
-     "kind": "EU call for proposals",
-     "status": "open",
-     "programme": "43152860"
     },
     {
      "source": "EU",
@@ -14965,13 +14930,37 @@
      "kind": "EU call for proposals",
      "status": "forthcoming",
      "programme": "43108390"
+    },
+    {
+     "source": "EU",
+     "id": "eu-HORIZON-CL5-2027-03-D5-05",
+     "ref": "HORIZON-CL5-2027-03-D5-05",
+     "title": "Higher Voltage, Megawatt Charging System compatible, modular powertrain for Heavy Duty Vehicles (HDV) (2ZERO Partnership)",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-05",
+     "opens": "2026-12-15",
+     "deadline": "2027-04-14",
+     "kind": "EU call for proposals",
+     "status": "forthcoming",
+     "programme": "43108390"
+    },
+    {
+     "source": "EU",
+     "id": "eu-HORIZON-CL5-2027-03-D5-03",
+     "ref": "HORIZON-CL5-2027-03-D5-03",
+     "title": "Data-driven circular economy for e-mobility ecosystem (2ZERO Partnership)",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL5-2027-03-D5-03",
+     "opens": "2026-12-15",
+     "deadline": "2027-04-14",
+     "kind": "EU call for proposals",
+     "status": "forthcoming",
+     "programme": "43108390"
     }
    ]
   },
   "RI": {
    "ok": true,
-   "checked": "2026-12-11T19:48:17.362Z",
-   "updated": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
+   "updated": "2026-12-12T02:00:47.718Z",
    "count": 41,
    "items": [
     {
@@ -15429,8 +15418,8 @@
   },
   "eTenders": {
    "ok": true,
-   "checked": "2026-12-11T19:48:17.362Z",
-   "updated": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
+   "updated": "2026-12-12T02:00:47.718Z",
    "count": 300,
    "items": [
     {
@@ -18985,13 +18974,13 @@
  },
  "watch": {
   "cf-feas": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 405,
-   "fails": 67
+   "fails": 68
   },
   "cf-poc": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "aa4ac17b9361",
@@ -19002,18 +18991,18 @@
    "fails": 0
   },
   "cf-award": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
-   "hash": "10de359a023f",
-   "changed": "2026-12-11",
+   "hash": "73bbfb8f32a4",
+   "changed": "2026-12-12",
    "since": "2026-11-24",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "ipp": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "b3a10c0b0a81",
@@ -19024,7 +19013,7 @@
    "fails": 0
   },
   "voucher": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "de6304c222f8",
@@ -19035,7 +19024,7 @@
    "fails": 0
   },
   "explore": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "bc4456f386fc",
@@ -19046,7 +19035,7 @@
    "fails": 0
   },
   "agile": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "da3ee3af37b7",
@@ -19057,7 +19046,7 @@
    "fails": 0
   },
   "rdi": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "0123fbf3b4e5",
@@ -19068,7 +19057,7 @@
    "fails": 0
   },
   "dtif": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "dc087667ed51",
@@ -19082,7 +19071,7 @@
    "fails": 0
   },
   "pssf": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "91f1ff2bd042",
@@ -19093,7 +19082,7 @@
    "fails": 0
   },
   "hpsu": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "63790fd90faa",
@@ -19104,7 +19093,7 @@
    "fails": 0
   },
   "gateways": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "09a5a7f4ed68",
@@ -19115,7 +19104,7 @@
    "fails": 0
   },
   "techcentres": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "cd4698f87000",
@@ -19126,13 +19115,13 @@
    "fails": 0
   },
   "eurostars": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 403,
-   "fails": 67
+   "fails": 68
   },
   "ri-invest": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "205ac28ccd24",
@@ -19143,7 +19132,7 @@
    "fails": 0
   },
   "ri-pathway": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "4e768816f6e2",
@@ -19154,18 +19143,18 @@
    "fails": 0
   },
   "ri-ent-fellow": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
-   "hash": "90360451be0d",
-   "changed": "2026-12-11",
+   "hash": "51269c27174d",
+   "changed": "2026-12-12",
    "since": "2026-11-24",
    "words": "open",
    "dates": [],
    "fails": 0
   },
   "ri-eps-pg": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "d18b6fb4af08",
@@ -19181,7 +19170,7 @@
    "fails": 0
   },
   "ri-societal": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "4e768816f6e2",
@@ -19192,7 +19181,7 @@
    "fails": 0
   },
   "ri-inspire": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "4e768816f6e2",
@@ -19203,7 +19192,7 @@
    "fails": 0
   },
   "ri-spinout": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "4e768816f6e2",
@@ -19214,7 +19203,7 @@
    "fails": 0
   },
   "ri-centres": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "8509750d7589",
@@ -19225,7 +19214,7 @@
    "fails": 0
   },
   "ri-usi": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "4e768816f6e2",
@@ -19236,7 +19225,7 @@
    "fails": 0
   },
   "ri-spp": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "d405035c7368",
@@ -19247,7 +19236,7 @@
    "fails": 0
   },
   "epsrc-ri": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "6ae838e900f0",
@@ -19258,7 +19247,7 @@
    "fails": 0
   },
   "ri-def": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "8cae91455b87",
@@ -19269,13 +19258,13 @@
    "fails": 0
   },
   "arc-ict": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 404,
-   "fails": 59
+   "fails": 60
   },
   "arc-health": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "831911c3f0f4",
@@ -19286,7 +19275,7 @@
    "fails": 0
   },
   "arc-ther": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "67eac1b55831",
@@ -19297,7 +19286,7 @@
    "fails": 0
   },
   "ceadar": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "c430184a1f7d",
@@ -19308,7 +19297,7 @@
    "fails": 0
   },
   "eurohpc": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "f92d54bba727",
@@ -19321,13 +19310,13 @@
    "fails": 0
   },
   "seai-rdd": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 403,
-   "fails": 67
+   "fails": 68
   },
   "seai-energise": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "b791010b888c",
@@ -19338,7 +19327,7 @@
    "fails": 0
   },
   "cetp": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "e74cb506fa03",
@@ -19349,7 +19338,7 @@
    "fails": 0
   },
   "gstp": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "168930058ad7",
@@ -19360,7 +19349,7 @@
    "fails": 0
   },
   "tde": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "5f2e3712fb13",
@@ -19371,7 +19360,7 @@
    "fails": 0
   },
   "philab": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "8af4fb23fe9c",
@@ -19382,13 +19371,13 @@
    "fails": 0
   },
   "spark": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 403,
-   "fails": 67
+   "fails": 68
   },
   "esa-bic": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "dd934317b118",
@@ -19399,7 +19388,7 @@
    "fails": 0
   },
   "artes": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "ecfc7195ac90",
@@ -19410,18 +19399,18 @@
    "fails": 0
   },
   "incubed": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
-   "hash": "df1188c50ced",
-   "changed": "2026-12-11",
+   "hash": "72f551087008",
+   "changed": "2026-12-12",
    "since": "2026-11-24",
    "words": "open",
    "dates": [],
    "fails": 0
   },
   "edf-sme": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "7bb717f98e18",
@@ -19434,18 +19423,18 @@
    "fails": 0
   },
   "edip": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
-   "hash": "8a2b9175adf5",
-   "changed": "2026-12-10",
+   "hash": "0182d6f0c612",
+   "changed": "2026-12-12",
    "since": "2026-11-24",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "edf": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "d331d72924e3",
@@ -19456,7 +19445,7 @@
    "fails": 0
   },
   "def-eq": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "414448fa6516",
@@ -19467,7 +19456,7 @@
    "fails": 0
   },
   "eic-step-def": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "ced98287139a",
@@ -19480,7 +19469,7 @@
    "fails": 0
   },
   "ei-dsr": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "52f9ff90722c",
@@ -19491,7 +19480,7 @@
    "fails": 0
   },
   "eic-path": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "54458da9f051",
@@ -19506,25 +19495,25 @@
    "fails": 0
   },
   "eic-trans": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 429,
-   "fails": 67
+   "fails": 68
   },
   "eic-acc": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 403,
-   "fails": 67
+   "fails": 68
   },
   "cl4": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 403,
-   "fails": 67
+   "fails": 68
   },
   "mera": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "ab3309af9641",
@@ -19535,19 +19524,19 @@
    "fails": 0
   },
   "msca-dn": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 404,
-   "fails": 67
+   "fails": 68
   },
   "msca-pf": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 404,
-   "fails": 67
+   "fails": 68
   },
   "msca-se": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "61f8b666c5b3",
@@ -19558,7 +19547,7 @@
    "fails": 0
   },
   "leo-feas": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "e04b40993e36",
@@ -19569,7 +19558,7 @@
    "fails": 0
   },
   "leo-prime": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "6b3fb61f0701",
@@ -19580,7 +19569,7 @@
    "fails": 0
   },
   "leo-exp": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "0bdbc1b2c5ed",
@@ -19591,7 +19580,7 @@
    "fails": 0
   },
   "rdtc": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "a6ee19f1a28d",
@@ -19602,7 +19591,7 @@
    "fails": 0
   },
   "kdb": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "dbdd833b6196",
@@ -19613,7 +19602,7 @@
    "fails": 0
   },
   "embark": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "c552edb0c7a2",
@@ -19624,7 +19613,7 @@
    "fails": 0
   },
   "seedcorn": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "8ef680649b62",
@@ -19635,29 +19624,29 @@
    "fails": 0
   },
   "fusion": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
-   "hash": "4af090422855",
-   "changed": "2026-12-11",
+   "hash": "71a901644277",
+   "changed": "2026-12-12",
    "since": "2026-11-24",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "cost": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
-   "hash": "56255e882d9a",
-   "changed": "2026-12-11",
+   "hash": "7028dee512a0",
+   "changed": "2026-12-12",
    "since": "2026-11-24",
    "words": "closed",
    "dates": [],
    "fails": 0
   },
   "eureka-net": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "dfbd4d9e8db4",
@@ -19668,13 +19657,13 @@
    "fails": 0
   },
   "eureka-smart": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 403,
-   "fails": 67
+   "fails": 68
   },
   "cl5-aero": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "9305e67453d4",
@@ -19685,13 +19674,13 @@
    "fails": 0
   },
   "cl4-space": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
-   "error": "fetch failed",
-   "fails": 1
+   "http": 503,
+   "fails": 2
   },
   "cleanh2": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "337d69995306",
@@ -19704,7 +19693,7 @@
    "fails": 0
   },
   "eit-rm": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "c9a65653c000",
@@ -19715,7 +19704,7 @@
    "fails": 0
   },
   "ramp": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "50b7ca1d3059",
@@ -19728,7 +19717,7 @@
    "fails": 0
   },
   "i3": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "1bcc06c2eed4",
@@ -19739,7 +19728,7 @@
    "fails": 0
   },
   "interreg-nwe": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "c0792807bf7e",
@@ -19750,7 +19739,7 @@
    "fails": 0
   },
   "interreg-aa": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "a2da326e0656",
@@ -19761,7 +19750,7 @@
    "fails": 0
   },
   "eudis-spinin": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "7911647f0fa2",
@@ -19772,19 +19761,19 @@
    "fails": 0
   },
   "hrb": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 403,
-   "fails": 8
+   "fails": 9
   },
   "cl1-health": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 403,
-   "fails": 52
+   "fails": 53
   },
   "ihi": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "18d66e59a8dd",
@@ -19795,7 +19784,7 @@
    "fails": 0
   },
   "eit-health": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "28e2626386c8",
@@ -19806,7 +19795,7 @@
    "fails": 0
   },
   "bioinnovate": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "0687feafe431",
@@ -19817,7 +19806,7 @@
    "fails": 0
   },
   "marine-inst": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "cd5a9d6e0a84",
@@ -19830,7 +19819,7 @@
    "fails": 0
   },
   "t:t-13630": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "6264e3337a7a",
@@ -19841,7 +19830,7 @@
    "fails": 0
   },
   "t:t-13660": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "555561a44d8b",
@@ -19852,7 +19841,7 @@
    "fails": 0
   },
   "t:t-13621": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "42d06c732f2a",
@@ -19863,7 +19852,7 @@
    "fails": 0
   },
   "t:t-13717": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "f2d53bdff7a0",
@@ -19874,7 +19863,7 @@
    "fails": 0
   },
   "t:t-13689": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "380fcbb122de",
@@ -19885,7 +19874,7 @@
    "fails": 0
   },
   "t:t-13761": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "0eea5d19c34f",
@@ -19896,7 +19885,7 @@
    "fails": 0
   },
   "t:t-gstp-cfp": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "44ea1783a782",
@@ -19907,7 +19896,7 @@
    "fails": 0
   },
   "t:t-gstp-derisk": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "44ea1783a782",
@@ -19918,7 +19907,7 @@
    "fails": 0
   },
   "t:t-bass-poc": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "c0ea5ace5a67",
@@ -19929,7 +19918,7 @@
    "fails": 0
   },
   "t:t-osip-disc": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "7070b0c5f117",
@@ -19940,7 +19929,7 @@
    "fails": 0
   },
   "t:t-osip-safety": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "8619f78e1946",
@@ -19951,7 +19940,7 @@
    "fails": 0
   },
   "t:t-eum-destine": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "15819475cf56",
@@ -19962,7 +19951,7 @@
    "fails": 0
   },
   "t:t-eum-lidar": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "5f1025f43353",
@@ -19973,13 +19962,13 @@
    "fails": 0
   },
   "t:t-sbir": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 403,
-   "fails": 67
+   "fails": 68
   },
   "t:t-ri-cyber": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "98a50a787d05",
@@ -19992,7 +19981,7 @@
    "fails": 0
   },
   "t:t-cleanav": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "c710d16203b7",
@@ -20003,7 +19992,7 @@
    "fails": 0
   },
   "t:t-eudis-hubs": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "c0ec4d232797",
@@ -20014,7 +20003,7 @@
    "fails": 0
   },
   "t:t-cern": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "8790c4ef1ad7",
@@ -20025,7 +20014,7 @@
    "fails": 0
   },
   "t:t-f4e": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "c6c9c22b5bfd",
@@ -20036,7 +20025,7 @@
    "fails": 0
   },
   "t:t-euspa": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "806159e66824",
@@ -20047,7 +20036,7 @@
    "fails": 0
   },
   "t:t-etenders": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "80bd4cbabdbb",
@@ -20058,7 +20047,7 @@
    "fails": 0
   },
   "t:t-eso": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "8d18e2251475",
@@ -20069,13 +20058,13 @@
    "fails": 0
   },
   "t:t-eda": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 403,
-   "fails": 67
+   "fails": 68
   },
   "t:t-tii": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "d2e23f4121a1",
@@ -20086,7 +20075,7 @@
    "fails": 0
   },
   "t:t-eirgrid": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "a939951462a2",
@@ -20097,7 +20086,7 @@
    "fails": 0
   },
   "t:t-gni": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "7f3382f95421",
@@ -20108,7 +20097,7 @@
    "fails": 0
   },
   "t:t-uisce": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "9378ce12ebfe",
@@ -20119,7 +20108,7 @@
    "fails": 0
   },
   "t:t-esb": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "c1462aa2f8fe",
@@ -20130,7 +20119,7 @@
    "fails": 0
   },
   "t:t-erju": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "757d657c2bef",
@@ -20143,7 +20132,7 @@
    "fails": 0
   },
   "t:t-epa": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "e9a04e4dec5b",
@@ -20156,7 +20145,7 @@
    "fails": 0
   },
   "p:amber": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "cb5f62f5b5cf",
@@ -20167,7 +20156,7 @@
    "fails": 0
   },
   "p:iform": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "92587183eef6",
@@ -20178,7 +20167,7 @@
    "fails": 0
   },
   "p:rinn-md": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "abf146c72d23",
@@ -20189,7 +20178,7 @@
    "fails": 0
   },
   "p:rinn-en": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "9c95c88fdf42",
@@ -20200,7 +20189,7 @@
    "fails": 0
   },
   "p:icomp": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "7585b714a03d",
@@ -20211,7 +20200,7 @@
    "fails": 0
   },
   "p:imr": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "9765f92dac5f",
@@ -20222,13 +20211,18 @@
    "fails": 0
   },
   "p:seam": {
-   "checked": "2026-12-11T19:48:17.362Z",
-   "ok": false,
-   "error": "The operation was aborted due to timeout",
-   "fails": 1
+   "checked": "2026-12-12T02:00:47.718Z",
+   "ok": true,
+   "http": 200,
+   "hash": "40076f59c732",
+   "changed": null,
+   "since": "2026-12-12",
+   "words": null,
+   "dates": [],
+   "fails": 0
   },
   "p:apt": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "7428e0bf9646",
@@ -20239,7 +20233,7 @@
    "fails": 0
   },
   "p:met": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "a35e71c7e2d7",
@@ -20250,7 +20244,7 @@
    "fails": 0
   },
   "p:tyndall": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "91db46605dc4",
@@ -20261,7 +20255,7 @@
    "fails": 0
   },
   "p:ceadar": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "65c17a6570bc",
@@ -20272,7 +20266,7 @@
    "fails": 0
   },
   "p:eirecomp": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "a6c5b787b979",
@@ -20283,7 +20277,7 @@
    "fails": 0
   },
   "p:enbio": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "f1807027bc40",
@@ -20294,13 +20288,13 @@
    "fails": 0
   },
   "p:henkel": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "error": "fetch failed",
-   "fails": 67
+   "fails": 68
   },
   "p:ppi": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "35388975c58c",
@@ -20311,19 +20305,19 @@
    "fails": 0
   },
   "p:realtra": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 404,
-   "fails": 67
+   "fails": 68
   },
   "p:ubotica": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 403,
-   "fails": 65
+   "fails": 66
   },
   "p:mbryonics": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "3da51046589e",
@@ -20334,7 +20328,7 @@
    "fails": 0
   },
   "p:esb": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "c1de3149153f",
@@ -20345,7 +20339,7 @@
    "fails": 0
   },
   "p:gdg": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "c44a540bd1a1",
@@ -20356,7 +20350,7 @@
    "fails": 0
   },
   "p:bsci": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "bca423923fcc",
@@ -20367,7 +20361,7 @@
    "fails": 0
   },
   "p:medtronic": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "f68f6c84a414",
@@ -20378,7 +20372,7 @@
    "fails": 0
   },
   "p:qub-acrg": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "bb05223f3efd",
@@ -20389,13 +20383,13 @@
    "fails": 0
   },
   "p:ulster-ecrc": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 403,
-   "fails": 67
+   "fails": 68
   },
   "p:ncc": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "490c356059ec",
@@ -20406,7 +20400,7 @@
    "fails": 0
   },
   "p:bristol-bci": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "3384122bb456",
@@ -20417,7 +20411,7 @@
    "fails": 0
   },
   "p:imperial-cc": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "514a6de9803f",
@@ -20428,7 +20422,7 @@
    "fails": 0
   },
   "p:twi": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "8f809cad105b",
@@ -20439,7 +20433,7 @@
    "fails": 0
   },
   "p:ore": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "e2454e8e3935",
@@ -20450,7 +20444,7 @@
    "fails": 0
   },
   "p:amrc": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "71f6078f2c87",
@@ -20461,7 +20455,7 @@
    "fails": 0
   },
   "p:royce": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "5b96939d37e9",
@@ -20472,7 +20466,7 @@
    "fails": 0
   },
   "p:surrey-ssc": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "803c33de16ba",
@@ -20483,7 +20477,7 @@
    "fails": 0
   },
   "p:ifam": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "3aaeaa669831",
@@ -20494,7 +20488,7 @@
    "fails": 0
   },
   "p:iwes": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "bb83449889a5",
@@ -20505,7 +20499,7 @@
    "fails": 0
   },
   "p:ivw": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "ae47a583c024",
@@ -20516,7 +20510,7 @@
    "fails": 0
   },
   "p:dlr": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "9598cb0aaec4",
@@ -20527,7 +20521,7 @@
    "fails": 0
   },
   "p:tudelft": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "c82d03d265fb",
@@ -20538,7 +20532,7 @@
    "fails": 0
   },
   "p:tno": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "9ad093f76124",
@@ -20549,7 +20543,7 @@
    "fails": 0
   },
   "p:kuleuven": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "71e4c59acc1a",
@@ -20560,18 +20554,18 @@
    "fails": 0
   },
   "p:imdea": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
-   "hash": "301bf3490c17",
-   "changed": "2026-12-11",
+   "hash": "dffd4904655f",
+   "changed": "2026-12-12",
    "since": "2026-11-25",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "p:cidetec": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "fc7a66b21aa4",
@@ -20582,18 +20576,18 @@
    "fails": 0
   },
   "p:tecnalia": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
-   "hash": "48679f0e713b",
-   "changed": "2026-12-11",
+   "hash": "8153599e5f9a",
+   "changed": "2026-12-12",
    "since": "2026-11-25",
    "words": null,
    "dates": [],
    "fails": 0
   },
   "p:aimplas": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "f78e228eb715",
@@ -20604,7 +20598,7 @@
    "fails": 0
   },
   "p:csem": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "d8b4c3f2bdf2",
@@ -20615,7 +20609,7 @@
    "fails": 0
   },
   "p:dtu-wind": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "0a78366eb5ad",
@@ -20626,7 +20620,7 @@
    "fails": 0
   },
   "p:rise": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "568a030ee877",
@@ -20637,7 +20631,7 @@
    "fails": 0
   },
   "p:sintef": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "973e0efdd9d6",
@@ -20648,7 +20642,7 @@
    "fails": 0
   },
   "p:twente": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "85022d5f137e",
@@ -20659,18 +20653,13 @@
    "fails": 0
   },
   "p:ise": {
-   "checked": "2026-12-11T19:48:17.362Z",
-   "ok": true,
-   "http": 200,
-   "hash": "b1967b057736",
-   "changed": null,
-   "since": "2026-12-11",
-   "words": null,
-   "dates": [],
-   "fails": 0
+   "checked": "2026-12-12T02:00:47.718Z",
+   "ok": false,
+   "error": "fetch failed",
+   "fails": 1
   },
   "p:airbus-ds": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "231c13ca1cef",
@@ -20681,7 +20670,7 @@
    "fails": 0
   },
   "p:tas": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": true,
    "http": 200,
    "hash": "2b527385e13d",
@@ -20692,10 +20681,10 @@
    "fails": 0
   },
   "p:ohb": {
-   "checked": "2026-12-11T19:48:17.362Z",
+   "checked": "2026-12-12T02:00:47.718Z",
    "ok": false,
    "http": 404,
-   "fails": 67
+   "fails": 68
   }
  }
 }
